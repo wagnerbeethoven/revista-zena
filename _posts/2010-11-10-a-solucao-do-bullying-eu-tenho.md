@@ -35,7 +35,7 @@ Tem também um detalhe, que não deve ser regra, mas era o que acontecia na Esco
 
 CANSEI de ver a direção fazer vista grossa para o Paulo. CANSEI de ver a vítima levar castigo enquanto ele saía assobiando e rindo – sim, RINDO! E, vejam bem: Paulo era o algoz da minha turma, mas havia os outros algozes, das outras turmas e, no fim das contas, todo mundo acabava machucado, menos os autores de tanta violência e bestialidade. E a direção? Tomando cafezinho na sala dos professores.
 
-<figure class="figure left figure-50"><img src="/img/pic/case_richard.jpg" alt="Richard Gale e Casey Heynes (Foto: Reprodução da TV)" title="Richard Gale e Casey Heynes (Foto: Reprodução da TV)" /><figcaption class="legenda">Richard Gale e Casey Heynes (Foto: Reprodução da TV)</figcaption></figure>
+<figure class="figure left figure-50"><img src="{{ '/img/pic/case_richard.jpg' | relative_url }}" alt="Richard Gale e Casey Heynes (Foto: Reprodução da TV)" title="Richard Gale e Casey Heynes (Foto: Reprodução da TV)" /><figcaption class="legenda">Richard Gale e Casey Heynes (Foto: Reprodução da TV)</figcaption></figure>
 
 O que eu quero dizer é que enquanto as escolas não punirem severamente os promotores do bullying nos aposentos de suas instituições NADA VAI MUDAR. É preciso colocá-los de castigo, repreendê-los publicamente, dar-lhes punição, suspensão, expulsão. E que se dane se um ou outro é filho daquele ou daquela.
 

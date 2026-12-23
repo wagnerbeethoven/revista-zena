@@ -44,7 +44,7 @@ Criticada pela sociedade patriarcal e machista, perseguida pela direita, difamad
 
 
 <figure class="figure figure-30 right">
-<img src="/img/pic/o-pasquim-1969.jpg" alt="O Pasquim 1969" title="O Pasquim 1969" />
+<img src="{{ '/img/pic/o-pasquim-1969.jpg' | relative_url }}" alt="O Pasquim 1969" title="O Pasquim 1969" />
 <figcaption class="legenda">
 </figcaption>
 </figure>
@@ -95,6 +95,6 @@ Leila Diniz, A Mulher de Ipanema, defensora do amor livre e do prazer sexual é 
 **Confira a galeria de fotos da atriz**  
 
 <figure>
-<img src="/img/pic/leila-diniz-galeria.jpg" alt="Na coluna esquerda, de cima para baixo: com Sérgio Cardoso em A Madona do Cedro; em Todas as Mulheres do Mundo; com Leonardo Villar em A Madona do Cedro e com Paulo José em Todas as Mulheres do Mundo. Na coluna central: Leila Diniz usando biquíni grávida durante a Ditadura Militar. Na coluna direita, de cima apra baixo: em Corisco, o Diabo Louro; com Paulo José em O Homem Nú e as duas últimas com Sérgio Cardoso em A Madona do Cedro." title="Na coluna esquerda, de cima para baixo: com Sérgio Cardoso em A Madona do Cedro; em Todas as Mulheres do Mundo; com Leonardo Villar em A Madona do Cedro e com Paulo José em Todas as Mulheres do Mundo. Na coluna central: Leila Diniz usando biquíni grávida durante a Ditadura Militar. Na coluna direita, de cima apra baixo: em Corisco, o Diabo Louro; com Paulo José em O Homem Nú e as duas últimas com Sérgio Cardoso em A Madona do Cedro." />
+<img src="{{ '/img/pic/leila-diniz-galeria.jpg' | relative_url }}" alt="Na coluna esquerda, de cima para baixo: com Sérgio Cardoso em A Madona do Cedro; em Todas as Mulheres do Mundo; com Leonardo Villar em A Madona do Cedro e com Paulo José em Todas as Mulheres do Mundo. Na coluna central: Leila Diniz usando biquíni grávida durante a Ditadura Militar. Na coluna direita, de cima apra baixo: em Corisco, o Diabo Louro; com Paulo José em O Homem Nú e as duas últimas com Sérgio Cardoso em A Madona do Cedro." title="Na coluna esquerda, de cima para baixo: com Sérgio Cardoso em A Madona do Cedro; em Todas as Mulheres do Mundo; com Leonardo Villar em A Madona do Cedro e com Paulo José em Todas as Mulheres do Mundo. Na coluna central: Leila Diniz usando biquíni grávida durante a Ditadura Militar. Na coluna direita, de cima apra baixo: em Corisco, o Diabo Louro; com Paulo José em O Homem Nú e as duas últimas com Sérgio Cardoso em A Madona do Cedro." />
 <figcaption class="legenda">Na coluna esquerda, de cima para baixo: com Sérgio Cardoso em A Madona do Cedro; em Todas as Mulheres do Mundo; com Leonardo Villar em A Madona do Cedro e com Paulo José em Todas as Mulheres do Mundo. Na coluna central: Leila Diniz usando biquíni grávida durante a Ditadura Militar. Na coluna direita, de cima apra baixo: em Corisco, o Diabo Louro; com Paulo José em O Homem Nú e as duas últimas com Sérgio Cardoso em A Madona do Cedro.</figcaption>
 </figure>

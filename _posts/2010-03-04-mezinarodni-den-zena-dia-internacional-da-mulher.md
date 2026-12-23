@@ -49,7 +49,7 @@ Avançamos e retrocedemos todos os dias. O caminho é longo, muitas vezes árdu
 
 
 <figure>
-  <img src="/img/pic/mezinarodni-den-zena-dia-internacional-da-mulher.jpg" alt="Imagens referentes ao Dia Internacional da Mulher" title="Imagens referentes ao Dia Internacional da Mulher" />
+  <img src="{{ '/img/pic/mezinarodni-den-zena-dia-internacional-da-mulher.jpg' | relative_url }}" alt="Imagens referentes ao Dia Internacional da Mulher" title="Imagens referentes ao Dia Internacional da Mulher" />
 </figure>
 
 [1]:http://eudecido.wordpress.com/

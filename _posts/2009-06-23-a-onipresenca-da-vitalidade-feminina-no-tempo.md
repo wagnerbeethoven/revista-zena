@@ -29,7 +29,7 @@ A dificuldade que um homem tem para escrever sobre as mulheres é mais que recon
 Então, acima do concreto e do abstrato, procuramos agora o neutro, esse pronome que não existe em nossa língua e que é a própria linguagem. Dulcinéia Monteiro, autora de "Mulher: Feminino Plural", diz que "são os diálogos entre Shiva – o princípio masculino – e Shakti – o princípio feminino – que descrevem a origem do mundo e suas transformações como um prazer criativo". Como a filosofia, então, vai resgatar essa origem? Esse é um desafio imenso, resgatar o pensamento feminino desde sua mitologia até a sua atual língua. Voltamos aos mitos conhecidos e vemos: "na Suméria, Inana – ‘tu que adoças todas as coisas’ – na Babilônia, Istar – ‘doce e sonora dama dos deuses’ – ; na Fenícia, Siría, Astarte – ‘sou aquela que enfeita macho e fêmea’ -; no Egito, Ísis; Em Roma, Vênus; na Grécia, Afrodite – amor e paixão – e Demeter – fertilidade", Dulcinéia.
 
 <figure>
-<img src="/img/pic/shivashakti.jpg" alt="Shiva e Shakti (Fonte: Internet)" title="Shiva e Shakti (Fonte: Internet)" />
+<img src="{{ '/img/pic/shivashakti.jpg' | relative_url }}" alt="Shiva e Shakti (Fonte: Internet)" title="Shiva e Shakti (Fonte: Internet)" />
 <figcaption class="legenda">Shiva e Shakti (Fonte: Internet)</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ Assim pensamos em dois arquétipos afrobrasileiros que sintetizam uma mulher: Ox
 
 
 <figure>
-<img src="/img/pic/detalhe-da-instalacao-o-cortejo-de-nelson-leirner-em-exposicao-no-ccbb-do-rio-foto-luciano-joaquim-flickr.jpg" alt="Detalhe da instalação 'O cortejo' de Nelson Leirner, em exposição no CCBB do Rio (Foto: Luciano Joaquim / Flickr)" title="Detalhe da instalação 'O cortejo' de Nelson Leirner, em exposição no CCBB do Rio (Foto: Luciano Joaquim / Flickr)" />
+<img src="{{ '/img/pic/detalhe-da-instalacao-o-cortejo-de-nelson-leirner-em-exposicao-no-ccbb-do-rio-foto-luciano-joaquim-flickr.jpg' | relative_url }}" alt="Detalhe da instalação 'O cortejo' de Nelson Leirner, em exposição no CCBB do Rio (Foto: Luciano Joaquim / Flickr)" title="Detalhe da instalação 'O cortejo' de Nelson Leirner, em exposição no CCBB do Rio (Foto: Luciano Joaquim / Flickr)" />
 <figcaption class="legenda">Detalhe da instalação 'O cortejo' de Nelson Leirner, em exposição no CCBB do Rio (Foto: Luciano Joaquim / Flickr)</figcaption>
 </figure>
 

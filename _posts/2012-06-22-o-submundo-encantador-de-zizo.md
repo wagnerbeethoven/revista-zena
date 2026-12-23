@@ -44,7 +44,7 @@ Lembrei da fanzine *beatnik* **EgoTrupe** de 2003, de presenciar banhos embriaga
 
 O roteiro de **Hilton Lacerda** é envolvente, as poesias são o ponto alto do filme. As sacadas são ótimas, as associações literárias, como Eneida, par romântico do poeta interpretado por Nanda Costa. "O filme foi inspirado na convivência com acidade, com Hilton, Xico Sá… É uma revolução e fala das nossas próprias vidas", afirma o diretor sobre o "submundo" recifense.
 
-<figure><img alt="Cláudio Assis (Foto: Victor Jucá /Jana Internacional de Cinema)" title="Cláudio Assis (Foto: Victor Jucá /Jana Internacional de Cinema)" src="/img/pic/claudio-assis-foto-victor-juca-jana-internacional-de-cinema.jpg" alt="Carminha Levy (Foto: Divulgacao)" title="Carminha Levy (Foto: Divulgacao)" /><figcaption class="legenda">Cláudio Assis (Foto: Victor Jucá /Jana Internacional de Cinema)</figcaption></figure>
+<figure><img alt="Cláudio Assis (Foto: Victor Jucá /Jana Internacional de Cinema)" title="Cláudio Assis (Foto: Victor Jucá /Jana Internacional de Cinema)" src="{{ '/img/pic/claudio-assis-foto-victor-juca-jana-internacional-de-cinema.jpg' | relative_url }}" alt="Carminha Levy (Foto: Divulgacao)" title="Carminha Levy (Foto: Divulgacao)" /><figcaption class="legenda">Cláudio Assis (Foto: Victor Jucá /Jana Internacional de Cinema)</figcaption></figure>
 
 No Festival de Paulínia (SP), quando o filme estreou em julho de 2011, ganhou oito prêmios. A segunda exibição foi na terrinha, na **IV Janela Internacional de Cinema do Recife**, onde a equipe e os amigos se divertiram aos montes. Cláudio Assis, diretor de *Amarelo Manga* (2002) e *Baixio das Bestas* (2006), mordeu, sorriu, dançou em cima da Variant azul estacionada na frente do Cine São Luiz. Parecia mesmo "o cão sem plumas" de **João Cabral de Melo Neto**.
 
@@ -105,4 +105,4 @@ Saiba mais em: **[febredoratofilme.com][1]** | **[facebook.com/febredoratofil
 
 [1]: http://www.febredoratofilme.com
 [2]: http://www.facebook.com/febredoratofilme
-[3]: http://twitter.com/febre_do_rato
+[3]: https://x.com/febre_do_rato

@@ -47,7 +47,7 @@ Quando voltei… era o palácio em festa!…<br /> E a voz d’Ela e de um homem
 * * *
 
 <figure class="figure figure-30 left">
-  <img src="/img/pic/castro-alvez-caricatura-tuba.jpg" alt="Castro Alves (Caricatura por Tuba)" title="Castro Alves (Caricatura por Tuba)" />
+  <img src="{{ '/img/pic/castro-alvez-caricatura-tuba.jpg' | relative_url }}" alt="Castro Alves (Caricatura por Tuba)" title="Castro Alves (Caricatura por Tuba)" />
   <figcaption class="legenda">Castro Alves (Caricatura por Tuba)</figcaption>
 </figure>**Antônio Frederico Castro Alves** (1847-1871) nasceu em Curralinho, hoje **Castro Alves**, interior da Bahia, e morreu em Salvador. Estudou Direito em Recife e depois em São Paulo. Destacou-se como poeta revolucionário e declamador eloquente, assim como grande autor de poemas líricos amorosos, com uma visão menos idealizada e mais sensual do amor e da mulher. Morreu aos vinte e quatro anos, após uma vivência boêmia. Entre as suas obras em poesia, indico *Espumas flutuantes* (1870) e *Os escravos*(1883).
 

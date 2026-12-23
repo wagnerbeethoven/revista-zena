@@ -35,4 +35,4 @@ Quantos aos discursos da sedução masculina para usufruir de bunda de mulher, o
 
 Sobre este assunto, nada mais tenho a dizer. Portanto, de ânus em ânus eu não falus.
 
-[1]: /img/eu-tambem-tenho-cu.jpg
+[1]: {{ '/img/pic/eu-tambem-tenho-cu.jpg' | relative_url }}

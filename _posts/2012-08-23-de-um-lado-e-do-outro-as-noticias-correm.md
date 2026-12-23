@@ -26,5 +26,5 @@ Enquanto candidatos correm desbaratinados para angariar **votos**, começa a cir
 [1]: http://twitter.com/#!/search/realtime/%23desmatamentozero 'Clique aqui para ver o twits publicados com essa hashtag'
 [2]: http://www.greenpeace.org/brasil/pt/
 [3]: https://twitter.com/GreenpeaceBR/status/233295918198312960
-[tweet]: /img/greenpeace-brasil.jpg "Tweet do Greenpeace Brasil"
-[logo]: /img/eleicoes-cidade-brasileira-se-recusa-a-votar.jpg "Recorte do jornal sobre a cidade brasileira que se recusa a votar nas eleições"
+[tweet]: {{ '/img/pic/greenpeace-brasil.jpg' | relative_url }} "Tweet do Greenpeace Brasil"
+[logo]: {{ '/img/pic/eleicoes-cidade-brasileira-se-recusa-a-votar.jpg' | relative_url }} "Recorte do jornal sobre a cidade brasileira que se recusa a votar nas eleições"

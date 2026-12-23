@@ -119,4 +119,4 @@ Avante, então.
 
 E que assim continue sendo.
 
- [1]: http://www.desdecuba.com/generaciony
+ [1]: https://www.14ymedio.com/blogs/generacion-y/

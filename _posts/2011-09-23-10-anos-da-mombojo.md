@@ -23,6 +23,6 @@ Você deverá garantir a sua entrada na festa até dia 3 de outubro, o show est�
 
 Achei esse cartaz de 2001, no começo a banda se chamava Mombojó Ragajá, guardei pois foi um dos únicos shows da Batatinha Frita, banda do amigo Carlos Mendonça, e por ser fã dos aniversariantes. É sensacional o movimento das bandas de garagem do Recife, ver algumas deslanchando como a Mombojó é uma alegria imensa. Parabéns pra vocês! Nos encontramos lá, para brincar como crianças, dançar, cantar as músicas agridoces da Mombojó, ser feliz…
 
-<figure><img src="/img/pic/cartaz-do-festival-rockambole-2001.jpg" alt="Cartaz do 'festival' Rockambole (2001)" title="Cartaz do 'festival' Rockambole (2001)" /><figcaption class="legenda">Cartaz do 'festival' Rockambole (2001)</figcaption></figure>
+<figure><img src="{{ '/img/pic/cartaz-do-festival-rockambole-2001.jpg' | relative_url }}" alt="Cartaz do 'festival' Rockambole (2001)" title="Cartaz do 'festival' Rockambole (2001)" /><figcaption class="legenda">Cartaz do 'festival' Rockambole (2001)</figcaption></figure>
 
 [1]: http://www.embolacha.com.br

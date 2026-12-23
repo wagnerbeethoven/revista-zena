@@ -32,7 +32,7 @@ A vida trágica foi uma moldura para que a dança da época desse lugar ao que h
 **Confira abaixo algumas fotos da dançarina**
 
 <figure>
-<img src="/img/pic/isadora-duncan.jpg" alt="Isadora Duncan. Nas duas útimas fotos: Isadora Duncan e suas discípulas e Isadora Duncan com Sergei Esenin (Foto: Divulgação)" title="Isadora Duncan. Nas duas útimas fotos: Isadora Duncan e suas discípulas e Isadora Duncan com Sergei Esenin (Foto: Divulgação)" />
+<img src="{{ '/img/pic/isadora-duncan.jpg' | relative_url }}" alt="Isadora Duncan. Nas duas útimas fotos: Isadora Duncan e suas discípulas e Isadora Duncan com Sergei Esenin (Foto: Divulgação)" title="Isadora Duncan. Nas duas útimas fotos: Isadora Duncan e suas discípulas e Isadora Duncan com Sergei Esenin (Foto: Divulgação)" />
 <figcaption class="legenda">Isadora Duncan. Nas duas útimas fotos: Isadora Duncan e suas discípulas e Isadora Duncan com Sergei Esenin (Foto: Divulgação)</figcaption>
 </figure>
 

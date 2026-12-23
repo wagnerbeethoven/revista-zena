@@ -26,7 +26,7 @@ tags:
 **Shiguemi Matsumiya** é professora universitária e está grávida de Raman, que significa "amado". Os dois, mãe e bebê, participam das aulas de ioga para grávidas da professora Heliane e a nova mamãe sente grande diferença em relação à conscientização de seu estado de gravidez. Já na primeira aula, sentiu melhoras significativas nas dores relacionadas ao nervo ciático&#42;.
 
 <figure class="figure figure-50">
-<img src="/img/pic/viviane-cavalcanti-foto-camila-ribas.jpg" alt="Viviane Cavancanti, mãe de Maria Clara, na posição Diamante, executando uma leve torção  (Foto: Camila Ribas)" title="Viviane Cavancanti, mãe de Maria Clara, na posição Diamante, executando uma leve torção  (Foto: Camila Ribas)" />
+<img src="{{ '/img/pic/viviane-cavalcanti-foto-camila-ribas.jpg' | relative_url }}" alt="Viviane Cavancanti, mãe de Maria Clara, na posição Diamante, executando uma leve torção  (Foto: Camila Ribas)" title="Viviane Cavancanti, mãe de Maria Clara, na posição Diamante, executando uma leve torção  (Foto: Camila Ribas)" />
 <figcaption class="legenda">Viviane Cavancanti, mãe de Maria Clara, na posição Diamante, executando uma leve torção  (Foto: Camila Ribas)</figcaption>
 </figure>
 
@@ -37,7 +37,7 @@ A prática de ioga para gestantes, com disciplina e liberação médica, pode tr
 Outro ponto positivo da atividade é o estímulo da relação entre mãe e filho. "No nosso corre-corre terminamos sem curtir tanto a gravidez, damos menos atenção do que devemos às nossas criaturinhas", diz Shiguemi, e acrescenta: "durante a ioga me sinto mais centrada em ser a mãe do meu filho, o ser gerador, acolhedor", comenta. A prática, diferente dos outros tipos de atividades físicas, consiste também em trabalhar o lado espiritual: acalma e desenvolve uma serenidade para vivenciar a mudança física e emocional.
 
 <figure class="figure figure-30 right">
-<img src="/img/pic/shigumi-matsumiya-foto-camila-ribas.jpg" alt="Shiguemi Matsumiya, mãe de Raman, na postura Cócoras na ponta dos pés (Foto: Camila Ribas)" title="Shiguemi Matsumiya, mãe de Raman, na postura Cócoras na ponta dos pés (Foto: Camila Ribas)" />
+<img src="{{ '/img/pic/shigumi-matsumiya-foto-camila-ribas.jpg' | relative_url }}" alt="Shiguemi Matsumiya, mãe de Raman, na postura Cócoras na ponta dos pés (Foto: Camila Ribas)" title="Shiguemi Matsumiya, mãe de Raman, na postura Cócoras na ponta dos pés (Foto: Camila Ribas)" />
 <figcaption class="legenda">Shiguemi Matsumiya, mãe de Raman, na postura Cócoras na ponta dos pés (Foto: Camila Ribas)</figcaption>
 </figure>
 

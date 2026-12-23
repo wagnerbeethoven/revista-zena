@@ -17,7 +17,7 @@ tags:
 ---
 **Magdalena Carmem Frida Kahlo y Calderón** nasceu em 6 de julho de 1907 no bairro de Cayoacán, México, numa casa hoje convertida em museu. Porém, costumava dizer que havia nascido no ano em que se iniciou a Revolução Mexicana, em 1910. Revolucionária e libertária desde pequena, vestia-se como homem na adolescência e usava toda sua excentricidade para afrontar a mãe.
     
-<figure class="figure figure-50 left"><img src="/img/pic/frida-kahlo-mi-nana-y-yo-1937.jpg" alt="Frida Kahlo, Mi Nana Y Yo (1937)" title="Frida Kahlo, Mi Nana Y Yo (1937)" /><figcaption class="legenda">Frida Kahlo, Mi Nana Y Yo (1937)</figcaption></figure>
+<figure class="figure figure-50 left"><img src="{{ '/img/pic/frida-kahlo-mi-nana-y-yo-1937.jpg' | relative_url }}" alt="Frida Kahlo, Mi Nana Y Yo (1937)" title="Frida Kahlo, Mi Nana Y Yo (1937)" /><figcaption class="legenda">Frida Kahlo, Mi Nana Y Yo (1937)</figcaption></figure>
 
 Pai fotógrafo, imigrante de origem alemã-judia, e mãe mexicana, que após seu nascimento adoeceu, e por está razão, Frida foi amamentada por uma ama de leite, a qual pintou como figura significante em sua vida. A mãe parece ter tido pouco envolvimento sentimental com a filha, enquanto o pai lhe despertava adoração, era o seu grande herói.Aos seis anos de idade teve poliomielite e ficou nove meses acamada, sendo apelidada de "perna de pau" pelos colegas do bairro.
 
@@ -25,7 +25,7 @@ Em 1922 Frida deixa Coyoacán e matricula-se na Escola Nacional Preparatória co
 
 Frida viajava de trem com seu primeiro amor, o jovem Alejandro Gómes, quando um drástico acidente aconteceu. Ela fraturou a coluna, algumas costelas, o osso pélvico, a pena direita em 11 locais, teve luxação no cotovelo esquerdo, o pé esmagado, o ombro deslocado, e uma ferida profunda no ventre produzida por uma barra de ferro que entrou através do seu quadril e saiu pela vagina – o que a impossibilitou de ter filhos, anseio eterno da pintora. O acidente foi expresso em seu diário pessoal: "Me partió El cuerpo y La vida em dos", e na tela "Los dos Fridas".
 
-<figure><img src="/img/pic/frida-kahlo-las-dos-fridas-1939.jpg" alt="Frida Kahlo, Las Dos Fridas (1939)" title="Frida Kahlo, Las Dos Fridas (1939)" /><figcaption class="legenda">Frida Kahlo, Las Dos Fridas (1939)</figcaption></figure>
+<figure><img src="{{ '/img/pic/frida-kahlo-las-dos-fridas-1939.jpg' | relative_url }}" alt="Frida Kahlo, Las Dos Fridas (1939)" title="Frida Kahlo, Las Dos Fridas (1939)" /><figcaption class="legenda">Frida Kahlo, Las Dos Fridas (1939)</figcaption></figure>
 
 Devido ao acidente, precisou passar longos nove meses presa à cama, imobilizada por um colete ortopédico. O destino trágico teve um efeito catalisador, fez desabrochar em Frida a alma de artista, pintora. A mãe instalou um cavalete na sua cama para ela se distrair pintando, logo depois acoplaram um espelho para que ela pudesse olhar ao redor– espelho esse que fez de Frida uma pintora autobiográfica, como a mesma disse: "Retrato a mim mesma porque passo muito tempo só e porque sou o motivo que melhor conheço". De acordo com Goethe, "O talento se desenvolve na solidão; o caráter no rio da vida". O rio de Frida era vermelho, a jovem foi quase assassinada pela vida, e deixou esse sentimento transbordar na sua obra.
 
@@ -34,7 +34,7 @@ Estava politicamente engajada na luta pela revolução comunista nas Américas. 
 Frida retratava, exclusivamente, seus sentimentos, sua alma, suas angustias, suas dores – físicas e psicológicas. "Minha pintura carrega em si a mensagem da dor. Creio que ela interessa pelo menos a algumas pessoas", escreveu Frida no seu diário. Inspirava-se na própria vida, e como nossa Clarice Lispector conseguiu construiu a imagem que queria perpetuar de si mesma, e a legitimou socialmente, com seus trajes típicos mexicanos, sua voz rouca e gestos exacerbados.
 
 
-<figure><img src="/img/pic/frida-kahlo-la-cama-volando-1932.jpg" alt="Frida Kahlo, La Cama Volando (1932)" title="Frida Kahlo, La Cama Volando (1932)" /><figcaption class="legenda">Frida Kahlo, La Cama Volando (1932)</figcaption></figure>
+<figure><img src="{{ '/img/pic/frida-kahlo-la-cama-volando-1932.jpg' | relative_url }}" alt="Frida Kahlo, La Cama Volando (1932)" title="Frida Kahlo, La Cama Volando (1932)" /><figcaption class="legenda">Frida Kahlo, La Cama Volando (1932)</figcaption></figure>
 
 Em "Hospital Henry Ford" ou "La cama volando", 1932 – Frida retrata um dos seus abortos. As inscrições na frente e na lateral da cama sinalizam com precisão o acontecimento: "Julho de 1932, FK", "Hospital Henry Ford, Detroit". Contrariando as prescrições médicas e seguindo o seu instinto e desejo de ser mãe, Frida levou a gravidez à frente, mas perdeu o bebê no terceiro mês. Mais um golpe do destino, mais uma dor. Pela mão esquerda da pintora saem seis fitas vermelhas parecidas com artérias que se ligam a objetos, símbolos da sua gravidez interrompida. O bebê morto e a flor murcha representam o espírito melancólico da mãe, e a pélvis óssea no chão a causa do abordo. "Pintar completou minha vida. Perdi três filhos e uma série de outras coisas, que teriam preenchido minha vida pavorosa. Minha pintura tomou o lugar de tudo isso. Creio que trabalhar é o melhor", afirmou Frida. Parece que ao pintar, Frida despejava e deixava um pouco da dor nos quadros, encontrava alegria.
 
@@ -69,9 +69,9 @@ o materialismo dialético".
 **Leitura recomendada:**
 
 <ul class="columns-2">
-<li><figure><img src="/img/pic/frida-kahlo-de-andrea-kettenmann-taschen-do-brasil.jpg" alt="Frida Kahlo de Andrea Kettenmann (Taschen do Brasil)" title="Frida Kahlo de Andrea Kettenmann (Taschen do Brasil)" /><figcaption class="legenda"></figcaption></figure>**Frida Kahlo** <br> Andrea Kettenmann<br> Taschen do Brasil<br> 96 páginas – Esgotado
+<li><figure><img src="{{ '/img/pic/frida-kahlo-de-andrea-kettenmann-taschen-do-brasil.jpg' | relative_url }}" alt="Frida Kahlo de Andrea Kettenmann (Taschen do Brasil)" title="Frida Kahlo de Andrea Kettenmann (Taschen do Brasil)" /><figcaption class="legenda"></figcaption></figure>**Frida Kahlo** <br> Andrea Kettenmann<br> Taschen do Brasil<br> 96 páginas – Esgotado
 </li>
-<li><figure><img src="/img/pic/frida-kahlo-cartas-apaixonadas-de-frida-kahlo-organizacao-de-martha-zamora-jose-olympio.jpg" alt="Cartas Apaixonadas De Frida Kahlo organização de Martha Zamora (José Olympio)" title="Cartas Apaixonadas De Frida Kahlo organização de Martha Zamora (José Olympio)" /><figcaption class="legenda"></figcaption></figure>**Cartas Apaixonadas De Frida Kahlo** <br> Martha Zamora (org.)<br> José Olympio<br> 216 páginas, R$ 30
+<li><figure><img src="{{ '/img/pic/frida-kahlo-cartas-apaixonadas-de-frida-kahlo-organizacao-de-martha-zamora-jose-olympio.jpg' | relative_url }}" alt="Cartas Apaixonadas De Frida Kahlo organização de Martha Zamora (José Olympio)" title="Cartas Apaixonadas De Frida Kahlo organização de Martha Zamora (José Olympio)" /><figcaption class="legenda"></figcaption></figure>**Cartas Apaixonadas De Frida Kahlo** <br> Martha Zamora (org.)<br> José Olympio<br> 216 páginas, R$ 30
 </li>
 </ul>
 <br>
@@ -84,12 +84,12 @@ o materialismo dialético".
 <br>
 **Confira algumas obras da pintora**
 
-<figure><img src="/img/pic/frida-kahlo-1938-cuatro-habitantes-de-mexico-1939-dos-desnudos-en-un-bosque.jpg" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>Cuatro Habitantes de Mexico (1938)</li><li>Dos Desnudos En Un Bosque (1939)</li></ul></figcaption></figure>
+<figure><img src="{{ '/img/pic/frida-kahlo-1938-cuatro-habitantes-de-mexico-1939-dos-desnudos-en-un-bosque.jpg' | relative_url }}" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>Cuatro Habitantes de Mexico (1938)</li><li>Dos Desnudos En Un Bosque (1939)</li></ul></figcaption></figure>
 
-<figure><img src="/img/pic/frida-kahlo-1940-el-sueno-la-cama-1944-la-columna-rota.jpg" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>El Sueno La Cama (1940)</li><li>La Columna Rota (1944)</li></ul></figcaption></figure>
+<figure><img src="{{ '/img/pic/frida-kahlo-1940-el-sueno-la-cama-1944-la-columna-rota.jpg' | relative_url }}" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>El Sueno La Cama (1940)</li><li>La Columna Rota (1944)</li></ul></figcaption></figure>
 
-<figure><img src="/img/pic/frida-kahlo-1940-la-mesa-herida-1954-los-hornos-de-ladrillo.jpg" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>La Mesa Herida (1940)</li><li>Los Hornos de Ladrillo (1954)</li></ul></figcaption></figure>
+<figure><img src="{{ '/img/pic/frida-kahlo-1940-la-mesa-herida-1954-los-hornos-de-ladrillo.jpg' | relative_url }}" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>La Mesa Herida (1940)</li><li>Los Hornos de Ladrillo (1954)</li></ul></figcaption></figure>
 
-<figure><img src="/img/pic/frida-kahlo-1945-moises-1937-recuerdo-el-corazon.jpg" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>Moises (1945)</li><li>Recuerdo El Corazon (1937)</li></ul></figcaption></figure>
+<figure><img src="{{ '/img/pic/frida-kahlo-1945-moises-1937-recuerdo-el-corazon.jpg' | relative_url }}" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>Moises (1945)</li><li>Recuerdo El Corazon (1937)</li></ul></figcaption></figure>
 
-<figure><img src="/img/pic/frida-kahlo-1945-sin-esperanza-1935-unos-cuantos-piquetitos-apasionadamente-enamorado.jpg" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>Sin Esperanza (1945)</li><li>Unos Cuantos Piquetitos Apasionadamente Enamorado (1935)</li></ul></figcaption></figure>
+<figure><img src="{{ '/img/pic/frida-kahlo-1945-sin-esperanza-1935-unos-cuantos-piquetitos-apasionadamente-enamorado.jpg' | relative_url }}" alt="" title="" /><figcaption class="legenda legend-columns-2"><ul><li>Sin Esperanza (1945)</li><li>Unos Cuantos Piquetitos Apasionadamente Enamorado (1935)</li></ul></figcaption></figure>

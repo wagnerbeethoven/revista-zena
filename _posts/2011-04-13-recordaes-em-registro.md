@@ -40,6 +40,6 @@ Olhar estas fotografias, refletir sobre os mecanismos de controles sociais que s
 **Confira algumas fotos de Nan Goldin**
 
 <figure>
-<img src="/img/pic/nan-goldin.jpg" alt="Fotos: Nan Goldin" title="Fotos: Nan Goldin" />
+<img src="{{ '/img/pic/nan-goldin.jpg' | relative_url }}" alt="Fotos: Nan Goldin" title="Fotos: Nan Goldin" />
 <figcaption class="legenda">Fotos: Nan Goldin</figcaption>
 </figure>

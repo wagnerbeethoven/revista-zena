@@ -43,7 +43,7 @@ Como em uma pesquisa detalhada, a autora relata os valores e costumes das famíl
 
 * * *
 
-<figure class="figure figure-30 right"><img src="/img/pic/o-plano-infinito.jpg" alt="O Plano Infinito de Isabel Allende" title="O Plano Infinito de Isabel Allende" /><figcaption class="legenda">O Plano Infinito de Isabel Allende</figcaption></figure>[www.isabel-allende.com][1]
+<figure class="figure figure-30 right"><img src="{{ '/img/pic/o-plano-infinito.jpg' | relative_url }}" alt="O Plano Infinito de Isabel Allende" title="O Plano Infinito de Isabel Allende" /><figcaption class="legenda">O Plano Infinito de Isabel Allende</figcaption></figure>[www.isabel-allende.com][1]
 
 Plano Infinito de Isabel Allende<br>
 Romance, 348 páginas<br>

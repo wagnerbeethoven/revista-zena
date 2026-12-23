@@ -37,7 +37,7 @@ A Fliporto não cabe em uma lauda, nem duas, principalmente para quem adora as b
 
 Entrei e dei de cara com livros infantis pendurados em árvores, ao lado várias tendas com atividades literárias para a criançada. Digo que um evento é bom quando muito fotografado pelo público. Vi várias cenas, inúmeros usando como pano de fundo a imagem lírica da menina lendo, produzida pela Fliporto. Magali, mesmo tendo apenas o ensino fundamental, foi conferir com o seu namoradinho. Achei tudo tão lindo.
 
-<figure class="figure right figure-50"><img src="/img/pic/criancas-foto-beto-figueiroa-e-santolima-divulgacao.jpg" alt="Crianças (Foto: Beto Figueiroa e SantoLima / Divulgação)" title="Crianças (Foto: Beto Figueiroa e SantoLima / Divulgação)" /><figcaption class="legenda">Crianças (Foto: Beto Figueiroa e SantoLima / Divulgação)</figcaption></figure>
+<figure class="figure right figure-50"><img src="{{ '/img/pic/criancas-foto-beto-figueiroa-e-santolima-divulgacao.jpg' | relative_url }}" alt="Crianças (Foto: Beto Figueiroa e SantoLima / Divulgação)" title="Crianças (Foto: Beto Figueiroa e SantoLima / Divulgação)" /><figcaption class="legenda">Crianças (Foto: Beto Figueiroa e SantoLima / Divulgação)</figcaption></figure>
 
 Na sexta (12/Nov), a judia Eva Schoss contou sua vivência com Anne Frank e os terrores da perseguição nazista na Polônia. Geneton Moraes questionou se eles, os judeus, foram avisados sobre o genocídio quando entraram no campo de concentração, ao qual Eva respondeu: "Ninguém tentou esconder, ao contrário, diziam com todo prazer". Saí um pouco perturbada, mas ao caminhar em direção ao cafezinho, ouvi: "Não mexa muito no peixe, qualquer tipo de carne solta água ao mexer". Descontraí com a surpresa, a Fliporto também promove palestras gastronômicas. Adorei a dica inusitada.
 
@@ -53,7 +53,7 @@ A cordelista Rivani Nasario, participante da Fliporto desde a primeira edição,
 
 Realmente, a Fliporto é "plural e inclusiva". Mas devemos fazer sempre mais pela literatura, que a elite poderosa tenha mais gestos nobres – a redundância é apelo; só assim conseguiremos evoluir mais educacionalmente. Seria perfeito também se os organizadores da Festa Literária Internacional de Pernambuco intervissem para o tombamento do antigo casario rosa da homenageada no evento, Clarice Lispector. Utopista, eu? Sonhos são pontes.
 
-<figure><img src="/img/pic/palestra-as-nossa-ficcoes-de-cada-dia-foto-tom-cabral-e-santolima-divulgacao.jpg" alt="Palestra 'As Nossa Ficcoes de Cada Dia' (Foto: Tom Cabral e SantoLima / Divulgação)" title="Palestra 'As Nossa Ficcoes de Cada Dia' (Foto: Tom Cabral e SantoLima / Divulgação)" /><figcaption class="legenda">Palestra "As Nossa Ficcoes de Cada Dia" (Foto: Tom Cabral e SantoLima / Divulgação)</figcaption></figure>
+<figure><img src="{{ '/img/pic/palestra-as-nossa-ficcoes-de-cada-dia-foto-tom-cabral-e-santolima-divulgacao.jpg' | relative_url }}" alt="Palestra 'As Nossa Ficcoes de Cada Dia' (Foto: Tom Cabral e SantoLima / Divulgação)" title="Palestra 'As Nossa Ficcoes de Cada Dia' (Foto: Tom Cabral e SantoLima / Divulgação)" /><figcaption class="legenda">Palestra "As Nossa Ficcoes de Cada Dia" (Foto: Tom Cabral e SantoLima / Divulgação)</figcaption></figure>
 
 
 **Maiores informações** 
@@ -68,5 +68,5 @@ Twitter: [youtube.com/user/fliportonet][5] <br>
 [1]: {{ site.baseurl }}/barbaraburil/materia/sexualidade-feminismo-e-genero-na-fliporto-2010/ "Sexualidade, feminismo e gênero na Fliporto 2010"
 [2]: http://www.fliporto.net "Site oficial da Fliporto"
 [3]: http://facebook.com/Fliporto "Página do Facebook""
-[4]: http://twitter.com/fliporto_pe "Perfil do Twitter""
+[4]: https://x.com/fliporto_pe "Perfil do Twitter"
 [5]: http://www.youtube.com/user/fliportonet "Canal do YouTube""

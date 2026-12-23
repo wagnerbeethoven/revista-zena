@@ -54,4 +54,4 @@ morrendo de saudades.
 
 **Confira algumas fotos do evento**
 
-<figure><img src="/img/pic/zine-de-cara-com-a-poesia-completa-10-anos.jpg" alt="Fotos do evento de comemoração de 10 anos do 'De cara com a Poesia'" title="Fotos do evento de comemoração de 10 anos do 'De cara com a Poesia'" /><figcaption class="legenda">Fotos do evento de comemoração de 10 anos do 'De cara com a Poesia'</figcaption></figure>
+<figure><img src="{{ '/img/pic/zine-de-cara-com-a-poesia-completa-10-anos.jpg' | relative_url }}" alt="Fotos do evento de comemoração de 10 anos do 'De cara com a Poesia'" title="Fotos do evento de comemoração de 10 anos do 'De cara com a Poesia'" /><figcaption class="legenda">Fotos do evento de comemoração de 10 anos do 'De cara com a Poesia'</figcaption></figure>

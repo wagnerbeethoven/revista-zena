@@ -29,7 +29,7 @@ Se a leitura da ficção pernambucana me apetece, então, leio os livros, faço 
 Eis a minha escolha: Mercadorias e futuro, de José Paes de Lira – Lirinha/Lirovsky. São Paulo: Ateliê, 2008, Col. LêProsa, vol. 7; Rasif – mar que arrebenta, de Marcelino Freire. Rio/São Paulo: Record, 2008; A mulher e o cavalo e outros contos, de Adrienne Myrtes. São Paulo: Alaúde/eraOdito editOra, 2006, Col. Bactéria, vol. 3.
 
 
-<figure class="figure left figure-30"><img src="/img/pic/mercadorias-do-futuro-de-lirinha.jpg" alt="Mercadorias do Futuro de Lirinha" title="Mercadorias do Futuro de Lirinha" /><figcaption class="legenda">Mercadorias do Futuro de Lirinha</figcaption></figure>
+<figure class="figure left figure-30"><img src="{{ '/img/pic/mercadorias-do-futuro-de-lirinha.jpg' | relative_url }}" alt="Mercadorias do Futuro de Lirinha" title="Mercadorias do Futuro de Lirinha" /><figcaption class="legenda">Mercadorias do Futuro de Lirinha</figcaption></figure>
 
 01. **Mercadorias do Futuro**, de Lirinha.
 
@@ -39,7 +39,7 @@ Lendo a Apresentação do ‘medium’ Lirovsky, já se vê que por aí começa 
 
 Em primeiro plano vêm os ‘jogadores’: João Pedra Maior, o ‘Tangerino de Almas da Cidade de Eutrópia’ e Benedito Heráclito, profeta armado em férias de gozo poético. Cada um deles é anunciado por mensageiros cuja função missionária é conduzir o iniciado Lirovsky pelas cavernas e encruzilhadas, para que, afinal, este receba sua sagração no papel de ‘vendedor’ da carga de profecias, isto é, ‘Mercadorias’. Lirovsky é incumbido de dar corpo ao livro Mercadorias e futuro, e de vendê-lo. Está escrito! Cumpra-se! Na ‘fé em Tereza Purpurina’. Lirovsky ‘aceita’, está vendendo o produto, mas sem abrir mão do direito à galhofa, típica dos camelôs de remédios e milagres.
 
-<figure class="figure left figure-30"><img src="/img/pic/rasif-mar-que-arrebenta-de-marcelino-freire.jpg" alt="Rasif – Mar que arrebenta de Marcelino Freire" title="Rasif – Mar que arrebenta de Marcelino Freire" /><figcaption class="legenda">Rasif – Mar que arrebenta de Marcelino Freire</figcaption></figure>
+<figure class="figure left figure-30"><img src="{{ '/img/pic/rasif-mar-que-arrebenta-de-marcelino-freire.jpg' | relative_url }}" alt="Rasif – Mar que arrebenta de Marcelino Freire" title="Rasif – Mar que arrebenta de Marcelino Freire" /><figcaption class="legenda">Rasif – Mar que arrebenta de Marcelino Freire</figcaption></figure>
 
 02. **Rasif – mar que arrebenta**, de Marcelino Freire.
 
@@ -49,7 +49,7 @@ Daí esse arrebatamento, tal qual o mar, que arrebenta suas ondas contra os arre
 
 Leco e outras tantas figuras, em miséria existencial ou socioeconômica, cuspindo caras de anjos de vizinhas, xingando as próprias mães e impróprias agruras; curtindo onomatopéias, interjeições, ‘gritos e sussurros’, ‘suspiros poéticos e saudades’, ‘impropérios que a opressão impõe’, loucura lúcida e lucidez delirante. Oralidade plena – construção, reconstrução do discurso da rua, do beco, do cortiço, do palco à Plínio Marcos, do camarim, do papo de cozinha, da roda bêbada de choro e riso, do salão de cabeleireiro, da lavanderia, do operário, da puta, do traveco e do beato. Oralidade rindo do sério discurso narrativo que põe o verbo no mais-que-perfeito o tempo todo como se "fora" natural da narração real, verossímil. Oralidade e fluência com o verbo no tempo presente, porque é na vida sangrada de hoje e no pensamento poético fragmentado de que hoje se arrastam, para o sofrimento e o gozo, são as personagens de Marcelino Freire. Discurso de pessoas mortais, semelhantes a toda e qualquer pessoa do mundo, a cada um de nós. São estas as criaturas que alimentam o coco ritmado em narrativa frenética, frase curta, ou o samba-canção, frase menos curta, da espera pelo amor, que não vem, da prosa contadora, não de causos – que não vêm ao caso –, mas de dramas, comédias, alegrias e tristezas do viver comum dessa rica fauna humana do planeta. Fauna que trabalha e sua e come o pão que até o diabo dentuço mastiga com sofrimento; fauna que faz e tenta brincar em paz o seu carnaval.
 
-<figure class="figure left figure-30"><img src="/img/pic/a-mulher-e-o-cavalo-e-outros-contos-de-adrienne-myrtes.jpg" alt="A mulher e o cavalo e outros contos de Adrienne Myrtes" title="A mulher e o cavalo e outros contos de Adrienne Myrtes" /><figcaption class="legenda">A mulher e o cavalo e outros contos de Adrienne Myrtes</figcaption></figure>
+<figure class="figure left figure-30"><img src="{{ '/img/pic/a-mulher-e-o-cavalo-e-outros-contos-de-adrienne-myrtes.jpg' | relative_url }}" alt="A mulher e o cavalo e outros contos de Adrienne Myrtes" title="A mulher e o cavalo e outros contos de Adrienne Myrtes" /><figcaption class="legenda">A mulher e o cavalo e outros contos de Adrienne Myrtes</figcaption></figure>
 
 03. **A mulher e o cavalo e outros contos**, de Adrienne Myrtes.
 

@@ -58,12 +58,12 @@ O Libertas é um grupo de psicólogos que existe há 20 anos. O compromisso soci
 Fone: (81) 3268 3596 / (81) 3268 3311 / (81) 3441 7462
 
 Site: **[http://www.libertas.com.br][1]**<br>
-Twitter: **[http://twitter.com/libertascomunid][2]**<br>
+Twitter: **[https://x.com/libertascomunid][2]**<br>
 Email: **[libertas@libertas.com.br][3]**<br>
  
 **Delegacia da Mulher**<br>
 Fone: (81) 3222-2622 / (81) 3303.5444
 
 [1]: http://www.libertas.com.br
-[2]: http://twitter.com/libertascomunid
+[2]: https://x.com/libertascomunid
 [3]: mailto:libertas@libertas.com.br

@@ -17,7 +17,7 @@ tags:
 Na estante do quarto, não tenho mais livros, apenas os acadêmicos. Foram para a sala depois que agarrei o meu Kindle com todas as minhas forças e vontade de nunca mais soltá-lo. Em duas semanas, não consegui desgrudar. Não senti falta do cheiro do papel e estou em lua-de-mel com meus livros digitais. Mas não vim aqui fazer propaganda. Pelo menos do aparelho. Vim contar que acabo de ler o relato da mãe de Cazuza (Cazuza: Só as Mães São Felizes, Editora Globo – 1997). Na verdade, um depoimento que Lucinha Araújo deu à jornalista Regina Echeverria.
 
 <figure class="figure figure-50 left">
-<img src="/img/pic/cazuza-revista-veja-26-de-abril-de-1989-reproducao-da-internet.jpg" alt="Cazuza: só as mães são felizes (Editora Globo - 1997)" title="Cazuza: só as mães são felizes (Editora Globo - 1997)" />
+<img src="{{ '/img/pic/cazuza-revista-veja-26-de-abril-de-1989-reproducao-da-internet.jpg' | relative_url }}" alt="Cazuza: só as mães são felizes (Editora Globo - 1997)" title="Cazuza: só as mães são felizes (Editora Globo - 1997)" />
 <figcaption class="legenda">Cazuza: só as mães são felizes (Editora Globo - 1997)</figcaption>
 </figure>
 Foram 20 horas de gravação, aposto que muitas lágrimas povoaram aquelas vozes saudosas. O relato, rico em detalhes, deixa a gente com saudades. E morrendo de admiração por ela, tamanha força que teve. Logo ele, que eu conheci suas músicas na minha adolescência vivida nos fins dos anos 90,bem depois de sua partida. Logo ele, que embalou parte da minha própria vida com suas poesias, melodias e verdades escancaradas. Que fez parte das minhas próprias histórias.
@@ -29,7 +29,7 @@ Lucinha começa contando a sua própria história de amor com João Araújo, pai
 Não é uma biografia. Ela fala aberta e tranqüilamente sobre o que se passava com ela e com o filho, da torcida da família, das emoções vividas e da suas relações mais íntimas. Da personalidade carismática, ácida e bem-humorada do cantor. O pequeno livro também traz diversos depoimentos das pessoas próximas, dando ao leitor uma noção mais exata do que foi a vida e a doença de Cazuza.
 
 <figure class="figure figure-50 right">
-<img src="/img/pic/cazuzaveja.jpg" alt="Cazuza, Revista Veja (26 de abril de 1989 / Reprodução da Internet)" title="Cazuza, Revista Veja (26 de abril de 1989 / Reprodução da Internet)" />
+<img src="{{ '/img/pic/cazuzaveja.jpg' | relative_url }}" alt="Cazuza, Revista Veja (26 de abril de 1989 / Reprodução da Internet)" title="Cazuza, Revista Veja (26 de abril de 1989 / Reprodução da Internet)" />
 <figcaption class="legenda">Cazuza, Revista Veja (26 de abril de 1989 / Reprodução da Internet)</figcaption>
 </figure>
 

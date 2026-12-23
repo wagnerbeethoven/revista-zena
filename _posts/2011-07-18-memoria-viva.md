@@ -4,7 +4,7 @@ author: Vitor Batista
 author-image: vitor-batista
 layout: post
 permalink: /vitorbatista/quadrinhos/memoria-viva/
-legend: memoria-viva-vitor-batista.jpg
+image: memoria-viva-vitor-batista.jpg
 legend: Roteiro e Arte por Vitor Batista
 categories:
   - Quadrinhos

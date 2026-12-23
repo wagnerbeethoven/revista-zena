@@ -4,7 +4,7 @@ author: Belisa Parente
 author-image: belisa-parente
 layout: post
 permalink: /belisaparente/materia/entrevista-com-a-escritora-jana-lauxen/
-image: jana-lauxen.jpg
+image: /img/authors/jana-lauxen.jpg
 categories:
   - Matéria
 tags:
@@ -77,6 +77,6 @@ Eles devem entrar em contato comigo através do e-mail [multifoco.jana@gmail.com
 Editora Multifoco:  **[editoramultifoco.com.br][2]**  
 Informações sobre Jana: **[janalauxen.blogspot.com.br][3]**
 
-[1]: mailot:multifoco.jana@gmail.com "Email de contato de Jana"
+[1]: mailto:multifoco.jana@gmail.com "Email de contato de Jana"
 [2]: http://www.editoramultifoco.com.br/ "Site da Editora Multifoco"
 [3]: http://janalauxen.blogspot.com.br/ "Blog da Jana"

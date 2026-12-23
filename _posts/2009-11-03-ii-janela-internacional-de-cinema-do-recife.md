@@ -18,7 +18,7 @@ A história dos povos está atravessada por narrativas de viagens. Em forma de d
 
 Os curtas mais aplaudidos no primeiro dia foram: "Minami em Close-up", que conta a história dos filmes da Boca do Lixo e da revista "Cinema em Close-up"; e "100 em 1", onde em um minuto se processa a degeneração física causada pelo tempo em um homem. No terceiro dia do evento, foram projetados dois filmes de peso. "Double Take", do belga Johan Grimonprez, e "Los Abrazos Rotos" (Abraços Partidos), de Almodóvar, líder de bilheteria. De acordo com Kleber Mendonça, curador do evento, foi o filme mais difícil de trazer ao Recife.
 
-<figure><img src="/img/pic/cena-abracos-partidos-pedro-almodovar.jpg" alt="Cena do filme, Abraços Partidos (Pedro Almodóvar)" title="Cena do filme, Abraços Partidos (Pedro Almodóvar)" /><figcaption class="legenda">Cena do filme, Abraços Partidos (Pedro Almodóvar)</figcaption></figure>
+<figure><img src="{{ '/img/pic/cena-abracos-partidos-pedro-almodovar.jpg' | relative_url }}" alt="Cena do filme, Abraços Partidos (Pedro Almodóvar)" title="Cena do filme, Abraços Partidos (Pedro Almodóvar)" /><figcaption class="legenda">Cena do filme, Abraços Partidos (Pedro Almodóvar)</figcaption></figure>
 
 Pedro Almodóvar, mais uma vez, encanta a platéia com uma fórmula que ele conhece bem – a excelência. Cores fortes, vibrantes, temática feminina, desejo de vida, e Penélope Cruz como musa, é claro, e um pouco de nudismo. O filme conta a história de um cineasta (Lluiz Homar), que ficou cego durante um trágico acidente de carro; o trauma o fez assumir seu pseudônimo, Harry Caine. Muitos anos depois, a partir das lembranças do cineasta, a história de amor entre ele e Lena (Penélope), separados pelo acidente citado, é desvendada.
 
@@ -30,6 +30,6 @@ O sucesso de bilheteria da 2ª Janela Internacional de Cinema do Recife provou q
 
 <iframe width="100%" height="500px" src="https://www.youtube.com/embed/V0nN-KHQde0" frameborder="0" allowfullscreen></iframe>  
 
-[Confira a programação completa, aqui.][1]</a>
+[Confira a programação completa, aqui.][1]
 
-[1]: {{ site.baseurl }}/assets/docs/pdf/programacaojanela2009.pdf
+[1]: https://jornalcultural.blogspot.com/2009/10/programacao-da-ii-janela-internacional.html

@@ -1,11 +1,14 @@
 <li
     title="{{ post.title | strip_html | escape_once }} por {{post.author | join: ", " | escape_once }} em {{ post.date | date: '%d/%m/%Y' }}">
+    {% include resolve-cover.html image=post.image %}
+    {% if cover_path %}
     <div aria-hidden="true"
-        style="background-image: url('{{ '/img/pic/' | append: post.image | relative_url }}');"
+        style="background-image: url('{{ cover_path | relative_url }}');"
         class="chamada-foto">
 
     </div>
-    <div class="chamada-texto">
+    {% endif %}
+    <div class="chamada-texto{% unless cover_path %} sem-capa{% endunless %}">
         <h2>
             <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
         </h2>

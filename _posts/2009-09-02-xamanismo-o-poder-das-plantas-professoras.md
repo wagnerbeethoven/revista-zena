@@ -28,7 +28,7 @@ O homem, desde as antigas civilizações, busca através das plantas a cura para
 
 Em antigos cultos religiosos não ocidentais, essas "plantas professoras" eram utilizadas com a finalidade de estabelecer um possível contato entre o homem e o Divino, assim como fazê-los evoluir espiritualmente. Outras culturas acreditavam que essas plantas eram o alimento dos deuses, e quando consumidas geravam energia vital e ampliavam os poderes mentais. A esses conhecedores dos segredos e mistérios das plantas, e da natureza em si, deu-se o nome de Xamã.O xamanismo é uma filosofia que visa o reencontro do homem com o seu mundo interior e estabelece ensinamentos baseados na observação da natureza: sol, lua, terra, água, fogo, ar, animais, plantas.
 
-<figure class="figure figure-30 right"><img src="/img/pic/carminha-levy-foto-divulgacao.jpg" alt="Carminha Levy (Foto: Divulgacao)" title="Carminha Levy (Foto: Divulgacao)" /><figcaption class="legenda">Carminha Levy (Foto: Divulgacao)</figcaption></figure>
+<figure class="figure figure-30 right"><img src="{{ '/img/pic/carminha-levy-foto-divulgacao.jpg' | relative_url }}" alt="Carminha Levy (Foto: Divulgacao)" title="Carminha Levy (Foto: Divulgacao)" /><figcaption class="legenda">Carminha Levy (Foto: Divulgacao)</figcaption></figure>
 
 É difícil precisar como e onde as práticas Xamânicas surgiram, indícios arqueológicos estimam de 20 a 30 mil anos. A pedagoga e psicóloga Carminha Levy, uma das pioneiras nos estudos de Xamânismo no Brasil, conceitua Xamã como "aquele que sabe". Na cultura tradicional, o Xamã pode ser um raizeiro, curandeiro ou rezadeiro que conhece bem a energia da natureza e as utiliza na cura da mente, corpo e espírito.
 
@@ -48,7 +48,7 @@ Wagner Lira comenta que algo intrínseco nesses jovens parece chamar por um dest
 
 Pesquisadores comentam também, que essa busca favoreceu o interesse pela saúde natural, a agricultura sustentável, as fontes renováveis de energia e os conceitos de moradia orgânica. Propiciando, assim, uma consciência ambiental mais abrangente.Entretanto, é importante alertar que o uso das "plantas professoras" precisa ser feito com a orientação de um mestre, mediador, sacerdote ou xamã, para que tais ensinamentos possam realmente ser apreendidos. E essa aprendizagem costuma ser diferenciada e particular.
 
-<figure><img src="/img/pic/pablo_amaringo-telas-1.jpg" alt="Pinturas do peruano Pablo Amaringo" title="Pinturas do peruano Pablo Amaringo" /></figure>
+<figure><img src="{{ '/img/pic/pablo_amaringo-telas-1.jpg' | relative_url }}" alt="Pinturas do peruano Pablo Amaringo" title="Pinturas do peruano Pablo Amaringo" /></figure>
 
 _Na imagem acima, da esquerda para a direita: 1. Chirapa Callo / Lengua de Arco Iris (Outubro, 2001); 2. Atun Huasi Amasanga/ Gran Templo de los Maestros (Novembro, 2001); 3. Goddess (Abril, 2000); 4. Cosmologia Espiritual (Novembro, 2001); 5. Simiruna Yachay / Poderes del Sumiruna (Fevereiro, 2002); 6. Pachamana Kausai / La Existencia de la Tierra (Novembro, 2001)._
 
@@ -58,27 +58,27 @@ A instituição religiosa CEBUDV surgiu em 1961, fundada por José Gabriel Costa
 
 Hoje, existem 131 unidades administrativas da CEBUDV no Brasil, com mais de 15 mil adeptos. Em Pernambuco existem quatro centros. No exterior existe um núcleo em Santa Fé, no Novo México (EUA) e na Espanha. O CEBUDV tem a liberação do Governo Federal para utilizar as duas "plantas professoras" (mariri e a chacrona) durante as sessões, e possui, desde 1986, profissionais da área de saúde pesquisando as propriedades da ayahuasca no Departamento Médico Científico da União do Vegetal (DEMEC). "Esse chá que a gente bebe é uma chave, e essa chave cabe em muitas portas. Não é o chá que modifica as pessoas, mas o perfeito entendimento da doutrina, do que se ensina, e dependo do querer de cada um em se melhorar. O chá facilita que a pessoa faça uma introspecção, examine o seu sentimento, a sua memória, e veja onde está errando. Paramos um pouco para pensar na vida, dentro do que é direito, correto, e, assim, podemos melhorar", afirma mestre Raul.
 
-<figure><img src="/img/pic/pablo_amaringo.jpg" alt="Pablo Amaringo (Foto: Divulgação)" title="Pablo Amaringo (Foto: Divulgação)" /><figcaption class="legenda">Pablo Amaringo (Foto: Divulgação)</figcaption></figure>
+<figure><img src="{{ '/img/pic/pablo_amaringo.jpg' | relative_url }}" alt="Pablo Amaringo (Foto: Divulgação)" title="Pablo Amaringo (Foto: Divulgação)" /><figcaption class="legenda">Pablo Amaringo (Foto: Divulgação)</figcaption></figure>
 
 **Pablo Amaringo** nasceu em 1943 em Pueril Libertária, região da Amazônia peruana. Teve o primeiro contato com a planta de poder **ayahuasca **aos 10 anos de idade, e desde então passou a buscar os segredos da fauna e flora peruana. Sob a inspiração do vegetal pinta suas viagens cósmicas, o homem interagindo com a natureza divina. Suas pinturas são vívidas, coloridas, detalhadas, harmoniosas, cheia de animais, plantas, espíritos e seres mitológicos. É coautor do livro **Ayahuasca Visions: The Religious Iconography of a Peruvian Shaman** (Berkeley, North Atlantic Books), juntamente com Luis Eduardo Luna. Fundou a escola de pintura **Usko-Ayar**, e supervisiona beberagens do vegetal **ayahuasca**.
 
 **Confira algumas obras do artista peruano, Pablo Amaringo**
 
 <figure>
-  <img src="/img/pic/pablo_amaringo-telas-2.jpg" alt="Pablo Amaringo (Foto: Divulgação)" title="Pablo Amaringo (Foto: Divulgação)" />
+  <img src="{{ '/img/pic/pablo_amaringo-telas-2.jpg' | relative_url }}" alt="Pablo Amaringo (Foto: Divulgação)" title="Pablo Amaringo (Foto: Divulgação)" />
   <figcaption class="legenda">Trabalhos do Pablo Amaringo (Foto: Divulgação)</figcaption>
 </figure>
 
 **Dicas de livros**
 <ul class="columns-2">
 <li>
-<figure class="figure figure-50"><img src="/img/pic/ayahuasca-visions-the-religious-iconography-of-a-peruvian-shaman.jpg" alt="Ayahuasca Visions: The Religious Iconography of a Peruvian Shaman" title="Ayahuasca Visions: The Religious Iconography of a Peruvian Shaman" /></figure>**Ayahuasca Visions: The Religious Iconography of a Peruvian Shaman**<br>
+<figure class="figure figure-50"><img src="{{ '/img/pic/ayahuasca-visions-the-religious-iconography-of-a-peruvian-shaman.jpg' | relative_url }}" alt="Ayahuasca Visions: The Religious Iconography of a Peruvian Shaman" title="Ayahuasca Visions: The Religious Iconography of a Peruvian Shaman" /></figure>**Ayahuasca Visions: The Religious Iconography of a Peruvian Shaman**<br>
 Luis Eduardo Luna e Pablo Amaringo.<br>
 Berkeley, North Atlantic Books<br>
 160 páginas, US$ 82.71
 </li>
 <li>
-<figure class="figure figure-50"><img src="/img/pic/o-uso-ritual-das-plantas-de-poder.jpg" alt="O Uso Ritual das Plantas de Poder" title="O Uso Ritual das Plantas de Poder" /></figure>**O Uso Ritual das Plantas de Poder**<br>
+<figure class="figure figure-50"><img src="{{ '/img/pic/o-uso-ritual-das-plantas-de-poder.jpg' | relative_url }}" alt="O Uso Ritual das Plantas de Poder" title="O Uso Ritual das Plantas de Poder" /></figure>**O Uso Ritual das Plantas de Poder**<br>
 Beatriz Labate e Sandra Goulart (orgs.).<br>
 Campinas/ SP, Editora Mercado de Letras.<br>
 520 páginas – R$ 82,00

@@ -81,7 +81,7 @@ Por sorte – e só por sorte – as ameaças do criminoso que eu chamava, na é
 
 Mas foi sorte minha.
 
-<figure class="figure figure-50 left"><img src="/img/pic/eliza-samudio-na-39-semana-de-gestacao-foto-divulgacao.jpg" alt="Eliza Samudio na 39ª semana de gestação (Foto Divulgação)" title="Eliza Samudio na 39ª semana de gestação (Foto Divulgação)" /><figcaption class="legenda">Eliza Samudio na 39ª semana de gestação (Foto Divulgação)</figcaption></figure>
+<figure class="figure figure-50 left"><img src="{{ '/img/pic/eliza-samudio-na-39-semana-de-gestacao-foto-divulgacao.jpg' | relative_url }}" alt="Eliza Samudio na 39ª semana de gestação (Foto Divulgação)" title="Eliza Samudio na 39ª semana de gestação (Foto Divulgação)" /><figcaption class="legenda">Eliza Samudio na 39ª semana de gestação (Foto Divulgação)</figcaption></figure>
 
 Sorte que Eliza, por exemplo, não teve.
 

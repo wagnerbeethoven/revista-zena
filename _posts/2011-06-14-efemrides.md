@@ -24,7 +24,7 @@ Mário Hélio, no prefácio, apresenta Gustavo Índio: "Nas rodas de Malherbe cu
 
 
 <figure class="figure right figure-30">
-<img src="/img/pic/efemerides-de-gustavo-fontes-editora-bagaco.jpg" alt=" Efemérides de Gustavo Fontes (Editora Bagaço)" title=" Efemérides de Gustavo Fontes (Editora Bagaço)" />
+<img src="{{ '/img/pic/efemerides-de-gustavo-fontes-editora-bagaco.jpg' | relative_url }}" alt=" Efemérides de Gustavo Fontes (Editora Bagaço)" title=" Efemérides de Gustavo Fontes (Editora Bagaço)" />
 <figcaption class="legenda">Efemérides de Gustavo Fontes <br />(Editora Bagaço)</figcaption>
 </figure>
 

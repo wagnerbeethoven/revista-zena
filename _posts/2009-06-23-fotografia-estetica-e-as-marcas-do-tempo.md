@@ -60,6 +60,6 @@ O contexto da fotografia está relacionado à sua funcionalidade; uma foto é fe
 **Confira algumas fotos da Larissa Alves**
 
 <figure>
-<img src="/img/pic/fotografia-estetica-e-as-marcas-do-tempo-foto-larissa-alves.jpg" alt="Fotos: Larissa Alves" title="Fotos: Larissa Alves" />
+<img src="{{ '/img/pic/fotografia-estetica-e-as-marcas-do-tempo-foto-larissa-alves.jpg' | relative_url }}" alt="Fotos: Larissa Alves" title="Fotos: Larissa Alves" />
 <figcaption class="legenda">Fotos: Larissa Alves</figcaption>
 </figure>

@@ -21,7 +21,7 @@ No evangelho de Felipe é possível encontrar o seguinte trecho: "A companheira 
 Dan Brown complementa esta ideia com o seguinte comentário: "Porque Jesus era Judeu (…) e o decoro social daquela época praticamente proibia que um judeu fosse solteiro. De acordo com os costumes judaicos, o celibato era proibido e a obrigação de um pai judeu era encontrar uma esposa adequada para o seu filho. Se Jesus não fosse casado, pelo menos um dos evangelhos da Bíblia teria mencionado isso e dado alguma explicação para o fato de ele ter ficado solteiro".
 
 <figure class="right figure figure-50">
-  <img src="/img/pic/maria-madalena-a-pintura-ao-lado-encontra-se-na-Igreja-de-saint-peter-franca.jpg" alt="Maria Madalena (Igreja de Saint Peter, França)" title="Maria Madalena (Igreja de Saint Peter, França)" />
+  <img src="{{ '/img/pic/maria-madalena-a-pintura-ao-lado-encontra-se-na-Igreja-de-saint-peter-franca.jpg' | relative_url }}" alt="Maria Madalena (Igreja de Saint Peter, França)" title="Maria Madalena (Igreja de Saint Peter, França)" />
   <figcaption class="legenda">Maria Madalena (Igreja de Saint Peter, França)</figcaption>
 </figure>A teóloga australiana Barbara Thiering, autora de *Jesus, the Man*, também afirma que Jesus era casado com Maria Madalena e a festa de noivado teria sido "As Bodas de Caná". O episódio é narrado apenas por João. Se ali aconteceu o primeiro "milagre" de Jesus, porque os outros evangelistas ignoraram "As Bodas de Caná"? Há a lembrança de que os servos dirigiram-se à Maria, mãe de Jesus, para reclamarem o vinho e não a outra pessoa, o "dono da festa", o que seria normal. Fora o fato de Maria Madalena estar sempre presente, incluindo trechos importantes da morte e passagem de Jesus. Ela foi a portadora da boa-nova da ressurreição.
 

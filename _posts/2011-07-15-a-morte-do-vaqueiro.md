@@ -35,7 +35,7 @@ A festa religiosa acontece no domingo (24) pela manhã com uma missa católica o
 Hoje o evento conta com uma superestrutura; camping, atendimento médico, segurança, alimentação e bebidas. Serrita é também uma cidade muito limpa, bonita e bem organizada. Na 1ª Missa do Vaqueiro, foto abaixo com Luiz Gonzaga no centro, só havia uma barraca de água de coco, muito interessante, o Ser Tão cheio de graça.
 
 <figure>
-<img src="/img/pic/luiz-gonzaga-no-centro-na-1-missa-do-vaqueiro-acervo-pessoal-de-margarida-parente.jpg" alt="Luiz Gonzaga no centro, na 1º Missa do Vaqueiro (Acervo pessoal de Margarida Parente)" title="Luiz Gonzaga no centro, na 1º Missa do Vaqueiro (Acervo pessoal de Margarida Parente)" />
+<img src="{{ '/img/pic/luiz-gonzaga-no-centro-na-1-missa-do-vaqueiro-acervo-pessoal-de-margarida-parente.jpg' | relative_url }}" alt="Luiz Gonzaga no centro, na 1º Missa do Vaqueiro (Acervo pessoal de Margarida Parente)" title="Luiz Gonzaga no centro, na 1º Missa do Vaqueiro (Acervo pessoal de Margarida Parente)" />
 <figcaption class="legenda">Luiz Gonzaga no centro, na 1º Missa do Vaqueiro (Acervo pessoal de Margarida Parente)</figcaption>
 </figure>
 

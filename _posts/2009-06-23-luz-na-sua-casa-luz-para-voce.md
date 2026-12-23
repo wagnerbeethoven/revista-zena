@@ -23,7 +23,7 @@ O toque pessoal que pensamos na hora de montar a nossa casa nem sempre precisa e
 De acordo com a arquiteta Anna Virgínia Baier, "é preciso estar atento, pois o excesso ou a falta de luz pode atrapalhar". Ela explica que uma iluminação ideal se encontra sempre com a funcionalidade, estética e design das peças. Na cozinha, por exemplo, há necessidade de uma luz mais próxima do natural, que não altere a cor dos alimentos e tire de cena qualquer brecha anti-higiênica ou sombra. Para isso, o adequado são lâmpadas mais difusas e algumas focalizadas no balcão e em cima do fogão.
 
 <figure>
-<img src="/img/pic/anna-virginia-baier-e-humberta-pereira-foto-camila-ribas.jpg" alt="Anna Virgínia Baier e Humberta Pereira (Foto: Camila Ribas)" title="Anna Virgínia Baier e Humberta Pereira (Foto: Camila Ribas)" />
+<img src="{{ '/img/pic/anna-virginia-baier-e-humberta-pereira-foto-camila-ribas.jpg' | relative_url }}" alt="Anna Virgínia Baier e Humberta Pereira (Foto: Camila Ribas)" title="Anna Virgínia Baier e Humberta Pereira (Foto: Camila Ribas)" />
 <figcaption class="legenda">Anna Virgínia Baier e Humberta Pereira (Foto: Camila Ribas)</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Foi consultada para esta matéria a especialista em iluminação [Fernanda Falc
 **Confira abaixo algumas fotos do trabalho da dupla** 
 
 <figure>
-<img src="/img/pic/luz-na-sua-casa-luz-para-voce-foto-anna-virginia-baier-e-humberta-pereira-2.jpg" alt="Luz na sua casa luz para você (Foto: Anna Virgínia Baier e Humberta Pereira/ Revista Zena)" title="Luz na sua casa luz para você (Foto: Anna Virgínia Baier e Humberta Pereira/ Revista Zena)" />
+<img src="{{ '/img/pic/luz-na-sua-casa-luz-para-voce-foto-anna-virginia-baier-e-humberta-pereira-2.jpg' | relative_url }}" alt="Luz na sua casa luz para você (Foto: Anna Virgínia Baier e Humberta Pereira/ Revista Zena)" title="Luz na sua casa luz para você (Foto: Anna Virgínia Baier e Humberta Pereira/ Revista Zena)" />
 <figcaption class="legenda">Luz na sua casa luz para você (Foto: Anna Virgínia Baier e Humberta Pereira/ Revista Zena)</figcaption>
 </figure>
 

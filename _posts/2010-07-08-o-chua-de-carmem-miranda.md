@@ -27,7 +27,7 @@ A "pequena notável" tinha um brilho interior, além da beleza física aparente 
 
 <ul class="columns-2">
   <li>
-    <img alt="Carmem &mdash; Uma Biografia por Ruy Castro"  title="Carmem &mdash; Uma Biografia por Ruy Castro" src="/img/pic/carmem-miranda-uma-biografia-ruy-castro.jpg" />
+    <img alt="Carmem &mdash; Uma Biografia por Ruy Castro"  title="Carmem &mdash; Uma Biografia por Ruy Castro" src="{{ '/img/pic/carmem-miranda-uma-biografia-ruy-castro.jpg' | relative_url }}" />
     <br />
     <strong>Carmen &#8211; Uma Biografia</strong> <br><br><br>
     Ruy Castro<br>
@@ -35,7 +35,7 @@ A "pequena notável" tinha um brilho interior, além da beleza física aparente 
     632 páginas – R$ 62,50
   </li>
   <li>
-    <img src="/img/pic/carmem-miranda-astros-e-estrelas-do-cinema-brasileiro-dicionario-de-atrizes-e-atores.jpg" alt="stros e Estrelas do Cinema Brasileiro &mdash; Dicionário de atrizes e atores por Antônio Leão da Silva Neto" title="stros e Estrelas do Cinema Brasileiro &mdash; Dicionário de atrizes e atores por Antônio Leão da Silva Neto" /><br />
+    <img src="{{ '/img/pic/carmem-miranda-astros-e-estrelas-do-cinema-brasileiro-dicionario-de-atrizes-e-atores.jpg' | relative_url }}" alt="stros e Estrelas do Cinema Brasileiro &mdash; Dicionário de atrizes e atores por Antônio Leão da Silva Neto" title="stros e Estrelas do Cinema Brasileiro &mdash; Dicionário de atrizes e atores por Antônio Leão da Silva Neto" /><br />
     <strong>Astros e Estrelas do Cinema Brasileiro &mdash; Dicionário de atrizes e atores</strong><br><br>
     Antônio Leão da Silva Neto<br>
     Editora Antônio Leão<br>
@@ -45,4 +45,4 @@ A "pequena notável" tinha um brilho interior, além da beleza física aparente 
 <br><br>
 **Confira abaixo algumas fotos da cantora (Foto: Agnaldo Silva/ Divulgação – Restauração: Bruno Joel):**
 
-<figure><img src="/img/pic/carmem-miranda-foto-divulgacao-2.jpg" alt="Carmen Miranda e suas várias facetas e acompanhada da sua irmã Aurora" title="Carmen Miranda e suas várias facetas e acompanhada da sua irmã Aurora" /><figcaption class="legenda">Carmen Miranda e suas várias facetas e acompanhada da sua irmã Aurora</figcaption></figure>
+<figure><img src="{{ '/img/pic/carmem-miranda-foto-divulgacao-2.jpg' | relative_url }}" alt="Carmen Miranda e suas várias facetas e acompanhada da sua irmã Aurora" title="Carmen Miranda e suas várias facetas e acompanhada da sua irmã Aurora" /><figcaption class="legenda">Carmen Miranda e suas várias facetas e acompanhada da sua irmã Aurora</figcaption></figure>

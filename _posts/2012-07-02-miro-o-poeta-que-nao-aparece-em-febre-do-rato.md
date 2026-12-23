@@ -63,7 +63,7 @@ _gole de fratele vita ..._
 _Domingo era o dia mais feliz_
 _Antes de Norma beijar um outro na boca_.
 
-<figure class="figure right figure-50"><img src="/img/pic/miro-foto-belisa-parente-alt-fest-fliporto-2010-2.jpg" alt="Miró (Foto: Belisa Parente / Alt Fest Fliporto, 2010)" title="Miró (Foto: Belisa Parente / Alt Fest Fliporto, 2010)" /><figcaption class="legenda">Miró (Foto: Belisa Parente / Alt Fest Fliporto, 2010)</figcaption></figure>
+<figure class="figure right figure-50"><img src="{{ '/img/pic/miro-foto-belisa-parente-alt-fest-fliporto-2010-2.jpg' | relative_url }}" alt="Miró (Foto: Belisa Parente / Alt Fest Fliporto, 2010)" title="Miró (Foto: Belisa Parente / Alt Fest Fliporto, 2010)" /><figcaption class="legenda">Miró (Foto: Belisa Parente / Alt Fest Fliporto, 2010)</figcaption></figure>
 
 A plateia, o distinto público, vai ao delírio. De rir, de gargalhar. Miró fala de um mundo abaixo do nível social do auditório. O primeiro elemento cômico é que a miséria é cômica. A maior comicidade é a desgraça que não sentimos na própria pele. A dor que não é a nossa, a dor pela qual não temos empatia, ah, ladies and gentlemen, como é cômica. Não iremos consultar nada agora, mas em algum lugar deve estar observado que o riso é manifestação pela desgraça alheia.
 

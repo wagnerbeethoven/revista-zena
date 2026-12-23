@@ -15,7 +15,7 @@ A Festa da Lavadeira é o maior encontro de cultura popular, genuína, do Nordes
 A história dessa festa teve início em 1987, quando Eduardo Melo, idealizador do evento, comprou a escultura de uma ‘Lavadeira’ do artista plástico Ronaldo Câmara e a levou para sua casa na Praia do Paiva, Município de Cabo de Santo Agostinho, a 40 km do Recife. No início, os participantes da Festa eram apenas os amigos de Eduardo, depois, a comunidade acolheu a festa, pessoas desconhecidas foram aparecendo, o público cresceu. "Então pensei, agora que a festa não é só mais dos amigos, é uma festa pública, uma festa que começa a se tornar popular, preciso me preocupar com a estrutura para receber essas pessoas", comentou Eduardo.
 
 <figure class="figure figure-50 right">
-  <img src="/img/pic/festa-lavadeira-foto-marcelo-lyra-divulgacao.jpg" atl="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)" title="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)">
+  <img src="{{ '/img/pic/festa-lavadeira-foto-marcelo-lyra-divulgacao.jpg' | relative_url }}" atl="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)" title="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)">
   <figcaption class="legenda">A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)</figcaption>
 </figure>
 
@@ -24,14 +24,14 @@ Em 1996, a festa ganhou seu primeiro palco. De acordo com a Coordenadora do Cent
 Encantou-me de cara a comunhão ali presente. Seja entre o público, artistas, nativos, a festa "profana" de uma maneira geral com o espiritual presente e louvado – no dia 02 de maio acontece "oficialmente" a festa religiosa, com oferendas para Iemanjá. Eduardo Melo um dia me disse, na véspera da Festa: "Vamos ter luta santa e guerra boa na terra". No ar e no mar, complemento. E a chuva que sempre cai é só mais uma constatação do espírito da Lavadeira, que lava até os mais terríveis sonhos e estigmas. A relação mítica que os moradores mantêm com a escultura da Lavadeira prova que os mitos e as lendas continuam presentes no imaginário popular – a Festa também é resistência cultural. A Lavadeira é concebida como uma MULHER para os nativos. Eles afirmam que a imagem os segue com os olhos e exala um perfume diferente. E lhe oferecem mangas, cocos, cajus, estrelas do mar, flores. A imagem da Lavadeira passou a ser tida pelos moradores da Praia do Paiva como uma representação de Iemanjá, construindo, assim, uma relação espiritual com a mesma.
 
 <figure>
-  <img src="/img/pic/isaar-foto-beto-figueiroa.jpg" atl="Isaar, uma das atrações da Festa da Lavadeira 2010 (Foto: Beto Figueiroa/ Divulgação)" title="Isaar, uma das atrações da Festa da Lavadeira 2010 (Foto: Beto Figueiroa/ Divulgação)">
+  <img src="{{ '/img/pic/isaar-foto-beto-figueiroa.jpg' | relative_url }}" atl="Isaar, uma das atrações da Festa da Lavadeira 2010 (Foto: Beto Figueiroa/ Divulgação)" title="Isaar, uma das atrações da Festa da Lavadeira 2010 (Foto: Beto Figueiroa/ Divulgação)">
   <figcaption class="legenda">Isaar, uma das atrações da Festa da Lavadeira 2010 (Foto: Beto Figueiroa/ Divulgação)</figcaption>
 </figure>
 
 No imaginário popular da comunidade sobrevivem histórias de Comadre Fulozinha, a mulher de branco, o curupira, a árvore mal assombrada. "O povo inventa e reinventa maneiras para sobreviver. E os mitos e as lendas tentam compor uma ordem social para o local. É muito importante existir mitos e lendas porque eles dão uma alma ao lugar", afirma Rúbia Lóssio no documentário ‘Sou do Povo, sou da Festa’. Interessante essa forma de resistência ao lado de uma metrópole como o Recife, como os quilombos foram. Mas quem comprova que as histórias dos moradores, muitos pescadores, são apenas mitos ou lendas? Já que estamos falando de cultura popular, vamos lembrar um ditado popular: "Toda história tem um fundo de verdade". Sem o pragmatismo de Peirce, algumas coisas simplesmente não conseguem se encaixar em fórmulas, estão além.
 
 <figure class="figure figure-50 left">
-  <img src="/img/pic/festa-da-lavadeira-foto-marcelo-lyra-2.jpg" atl="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)" title="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)">
+  <img src="{{ '/img/pic/festa-da-lavadeira-foto-marcelo-lyra-2.jpg' | relative_url }}" atl="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)" title="A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)">
   <figcaption class="legenda">A festa da Lavadeira (Foto: Marcelo Lyra/ Divulgação)</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ Entre os inúmeros artistas presentes no evento, representantes ilustres como Me
 Comentário de uma integrante da comunidade da Festa no Orkut, em tópico que questionava: "O que foi a Lavadeira 2006? Se prenunciem…": (sic) "LAVAGEM DA ALMA. Não teve um só ser (rico ou pobre) que não estivesse sujo de lama. Um verdadeiro Woodstock do Brasil. Uma verdadeira união entre pessoas comuns num só objetivo – curtir o dia inteiro sem se importar se estava melado ou não. Sem essas babaquices de retocar a maquiagem ou combinação de roupas e exibição de bens. Essa festa é o máximo. É realmente terapêutica", disse.
 
 <figure class="figure figure-50 right">
-  <img src="/img/pic/cena-do-documentario-sou-do-oovo-sou-da-festa.jpg" atl="Cena do documentário 'Sou do Povo, sou da Festa'" title="Cena do documentário 'Sou do Povo, sou da Festa'">
+  <img src="{{ '/img/pic/cena-do-documentario-sou-do-oovo-sou-da-festa.jpg' | relative_url }}" atl="Cena do documentário 'Sou do Povo, sou da Festa'" title="Cena do documentário 'Sou do Povo, sou da Festa'">
   <figcaption class="legenda">Cena do documentário "Sou do Povo, sou da Festa"</figcaption>
 </figure>Em 2005, a Festa da Lavadeira ganhou apoio das leis de incentivo à cultura do Estado de Pernambuco e disparou em quantidade de público e atrações. Nesse mesmo ano, a festa entrou para o calendário de turismo do Estado e foi convidada a se retirar da Praia do Paiva pelo grupo ‘Reserva do Paiva’ – projeto de um residencial de luxo da Odebrecht Realizações Imobiliárias Ltda. Neste ano, 2010, Eduardo Melo precisou recorreu ao Ministério Público do Estado, Delegacia e Ministério Público Federal, para que a festa pudesse acontecer no seu lugar de origem – a área da Festa havia sido cercada. Ano passado a ‘Reserva do Paiva’ divulgou uma nota dizendo que a proposta de realocação da festa visa melhorar o acesso e a circulação do público. Um discurso de desenvolvimento sustentável vem acometendo a especulação imobiliária. Querem segregar nossas praias, torná-las privadas? Mainha já dizia: "Como pode meu Deus, algo tão maravilhoso ainda ser público?! Só Deus!". Daqui a pouco tentam vender um braço de mar.
 

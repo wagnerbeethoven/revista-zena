@@ -43,7 +43,7 @@ Já nos anos 80, Morissey com a sua banda The Smiths – que já se encaixou e
 Duran Duran, banda inglesa "*new romantic*" também oitentista, encabeçada pelo vocalista Stephen Duffy, detentor de uma voz tenra, suave e sexy, conferia à banda uma atmosfera difenciada das outras bandas de mesmo estilo. Entre seus sucessos podemos citar "*Come undone*" e "*The reflex*", que diz: *" You gone too far this time, but I’m dancing on the Valentine, tell you somebody’s fooling around with my chances on the dangerline*"<sup>4</sup> e "*The seventh stranger*".
 
 <figure class="right figure figure-50">
-  <img src="/img/pic/placebo.jpg" alt="Placebo (Steve Forrest, Stefan Olsdal e Brian Molko)" title="Placebo (Steve Forrest, Stefan Olsdal e Brian Molko)" />
+  <img src="{{ '/img/pic/placebo.jpg' | relative_url }}" alt="Placebo (Steve Forrest, Stefan Olsdal e Brian Molko)" title="Placebo (Steve Forrest, Stefan Olsdal e Brian Molko)" />
   <figcaption class="legenda">Placebo (Steve Forrest, Stefan Olsdal e Brian Molko)</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ Do Suede destacamos "*Animal Nitrate*" e "*Obssesions*": " I*t’s the way you p
 
 
 <figure>
-  <img src="/img/pic/um-pouco-de-androginia.jpg" alt="David Bowie (coluna da esquerda) Brett Anderson (Suede, coluna central) e Brian Molko (Vocalista da banda Placebo, coluna da direita)" title="David Bowie (coluna da esquerda) Brett Anderson (Suede, coluna central) e Brian Molko (Vocalista da banda Placebo, coluna da direita)" />
+  <img src="{{ '/img/pic/um-pouco-de-androginia.jpg' | relative_url }}" alt="David Bowie (coluna da esquerda) Brett Anderson (Suede, coluna central) e Brian Molko (Vocalista da banda Placebo, coluna da direita)" title="David Bowie (coluna da esquerda) Brett Anderson (Suede, coluna central) e Brian Molko (Vocalista da banda Placebo, coluna da direita)" />
   <figcaption class="legenda">David Bowie (coluna da esquerda) Brett Anderson (Suede, coluna central) e Brian Molko (Vocalista da banda Placebo, coluna da direita)</figcaption>
 </figure>
 

@@ -59,7 +59,7 @@ Mas entendo, claro, que a Feira tem um significado imenso para a rede hoteleira,
 Publicá-lo. Publicar um livro exige mais sorte, resistência e talento que o ato de escrevê-lo.
 
 
-<figure class="figure figure-50 left"><img src="/img/pic/soledad-em-recife-de-uraniano-mota-boitempo-editorial-2009.jpg" alt="Soledad Em Recife de Uraniano Mota (Boitempo Editorial, 2009)" title="Soledad Em Recife de Uraniano Mota (Boitempo Editorial, 2009)" /><figcaption class="legenda"></figcaption>Soledad Em Recife de Uraniano Mota (Boitempo Editorial, 2009)</figure>
+<figure class="figure figure-50 left"><img src="{{ '/img/pic/soledad-em-recife-de-uraniano-mota-boitempo-editorial-2009.jpg' | relative_url }}" alt="Soledad Em Recife de Uraniano Mota (Boitempo Editorial, 2009)" title="Soledad Em Recife de Uraniano Mota (Boitempo Editorial, 2009)" /><figcaption class="legenda"></figcaption>Soledad Em Recife de Uraniano Mota (Boitempo Editorial, 2009)</figure>
     
 
 **"Soledad no Recife" foi um fruto feliz apesar da tragicidade da história? Qual é o sentimento de Urariano hoje pelo livro?**  

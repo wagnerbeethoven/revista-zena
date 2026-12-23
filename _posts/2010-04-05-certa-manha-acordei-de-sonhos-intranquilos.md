@@ -32,7 +32,7 @@ E que bom que Otto abandonou as batas longas. Hehehe O malungo do Recife agora u
 
 "O Desejo é um tempo parado, é quando se troca as datas dos bichos e das flores. É quando aumenta a rachadura da velha parede. É quando se vira a folha da história, é quando se pinta um fio branco na cabeleira preta. É quando se endurece o rastro do sorriso, por dentro dos olhos. Eu sei que a viagem é longa. Voz vai e vem. Ei! Ei! Você está aí? Vontade de abraçar o infinito". Lindo! Também tem participação de Céu e Julieta Venegas. E a regravação de "Naquela Mesa", de Sérgio Bittencourt, ratificando o amor dolorido presente em todo o disco. Com produção de Pupilo, que também assume a bateria e percussão. Dengue no baixo e Fernando Catatau na guitarra. Eis Otto e banda. Vale à pena conferir o trabalho. O cd está disponível em formato virtual para ser baixado gratuitamente, e também pode ser encontrado na Livraria Cultura. O cantor já fala no próximo disco. É isso aí Otto, vamos criar e criar, músicas sempre orgasmáticas.
 
-<figure class="figure figure-30 left"><img src="/img/pic/otto-disco.jpg" alt="Otto - Certa Manha Acordei de Sonhos Intranquilos" title="Otto - Certa Manha Acordei de Sonhos Intranquilos" /><figcaption class="legenda"></figcaption></figure>**Certa Manha Acordei de Sonhos Intranquilos**<br>
+<figure class="figure figure-30 left"><img src="{{ '/img/pic/otto-disco.jpg' | relative_url }}" alt="Otto - Certa Manha Acordei de Sonhos Intranquilos" title="Otto - Certa Manha Acordei de Sonhos Intranquilos" /><figcaption class="legenda"></figcaption></figure>**Certa Manha Acordei de Sonhos Intranquilos**<br>
 Otto<br>
 Nublu Records<br><br>
 [trama.uol.com.br/otto][1]

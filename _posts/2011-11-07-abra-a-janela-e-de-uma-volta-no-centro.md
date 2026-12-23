@@ -39,4 +39,4 @@ Informações: (81) 3032-4972 | janelacritica@janeladecinema.com.br
 **[O horário e lugar de exibição dos filmes citados foram destacados na Programação do Janela publicada na Revista Zena.][2]**
 
 [1]: http://www.janeladecinema.com.br"
-[2]: http://www.revistazena.com.br/revistazena/materia/programacao-janela-de-cinema/
+[2]: {{ '/revistazena/materia/programacao-janela-de-cinema/' | relative_url }}

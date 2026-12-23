@@ -16,7 +16,7 @@ Silvia Schmidt é uma andarilha corajosa, regida pelo sol e pela lua em Leão. P
 
 > Sou volátil como uma brisa que passa, mas deixa um aroma doce no ar. O meu sonho é poder viver materialmente do SONHO, tema principal de minha arte. A poesia nasceu em mim… é uma percepção, um estado de ser e sentir… ela flui a revelia quase sempre quando vi... já escrevi!
 
-<figure><img src="/img/pic/cobalto-foto-mari-patriota-projeto-provador.jpg" alt="Cobalto (Foto: Mari Patriota/ Projeto Provador)" title="Cobalto (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Cobalto (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
+<figure><img src="{{ '/img/pic/cobalto-foto-mari-patriota-projeto-provador.jpg' | relative_url }}" alt="Cobalto (Foto: Mari Patriota/ Projeto Provador)" title="Cobalto (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Cobalto (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
 
 **Cobalto**  
 Pintei as unhas de azul cobalto e sai por ai!
@@ -26,7 +26,7 @@ Sapato alto_astral...
 
 ---
 
-<figure><img src="/img/pic/seu-jeito-meu-jeito-foto-mari-patriota-projeto-provador.jpg" alt="Olho (Foto: Mari Patriota/ Projeto Provador)" title="Olho (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Olho (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
+<figure><img src="{{ '/img/pic/seu-jeito-meu-jeito-foto-mari-patriota-projeto-provador.jpg' | relative_url }}" alt="Olho (Foto: Mari Patriota/ Projeto Provador)" title="Olho (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Olho (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
 
 **Olho**
 
@@ -34,7 +34,7 @@ Meu olhöölhou<br /> Seu só riso<br /> Em vt preto e branco<br /> Sim tonia<br
 
 ---
 
-<figure><img src="/img/pic/olho-foto-mari-patriota-projeto-provador.jpg" alt="Seu jeito, meu jeito (Foto: Mari Patriota/ Projeto Provador)" title="Seu jeito, meu jeito (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Seu jeito, meu jeito (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
+<figure><img src="{{ '/img/pic/olho-foto-mari-patriota-projeto-provador.jpg' | relative_url }}" alt="Seu jeito, meu jeito (Foto: Mari Patriota/ Projeto Provador)" title="Seu jeito, meu jeito (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Seu jeito, meu jeito (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
 
 **Seu jeito, meu jeito**
 
@@ -46,7 +46,7 @@ Um querer muito mais que dizer  THE END.
 
 ---
 
-<figure><img src="/img/pic/poeta-foto-mari-patriota-projeto-provador.jpg" alt="Poeta (Foto: Mari Patriota/ Projeto Provador)" title="Poeta (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Poeta (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
+<figure><img src="{{ '/img/pic/poeta-foto-mari-patriota-projeto-provador.jpg' | relative_url }}" alt="Poeta (Foto: Mari Patriota/ Projeto Provador)" title="Poeta (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Poeta (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
 
 **Poeta**
 
@@ -54,7 +54,7 @@ Há um frio, um frio latente<br /> Há um poeta vindo ao meu corpo<br /> Como le
 
 ---
 
-<figure><img src="/img/pic/amante-foto-mari-patriota-projeto-provador.jpg" alt="Amante (Foto: Mari Patriota/ Projeto Provador)" title="Amante (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Amante (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
+<figure><img src="{{ '/img/pic/amante-foto-mari-patriota-projeto-provador.jpg' | relative_url }}" alt="Amante (Foto: Mari Patriota/ Projeto Provador)" title="Amante (Foto: Mari Patriota/ Projeto Provador)" /><figcaption class="legenda">Amante (Foto: Mari Patriota/ Projeto Provador)</figcaption></figure>
 
 **Amante**
 

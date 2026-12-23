@@ -24,7 +24,7 @@ Conseguir fazer álbuns notáveis com a mesma qualidade, durante muitos anos, é
 
 A criatividade musical, frequentemente, decaí com o passar do tempo. Às vezes até o próprio artista começa a desacreditar que conseguirá fazer um trabalho melhor. Mas ao invés de cair fora, continua tentando sem êxito, só conseguindo prolongar sua carreira por causa de melodias que lembram outras ou por ter cultivado muitos fãs fiéis que continuam acreditando que algo grandioso virá.
 
-<figure class="figure figure-30 left"><img src="/img/pic/hole-nobodys-daughter-mercury-records.jpg" alt="Hole, Nobodys Daughter (Mercury Records)" title="Hole, Nobodys Daughter (Mercury Records)" /><figcaption class="legenda">Hole, Nobodys Daughter (Mercury Records)</figcaption></figure>
+<figure class="figure figure-30 left"><img src="{{ '/img/pic/hole-nobodys-daughter-mercury-records.jpg' | relative_url }}" alt="Hole, Nobodys Daughter (Mercury Records)" title="Hole, Nobodys Daughter (Mercury Records)" /><figcaption class="legenda">Hole, Nobodys Daughter (Mercury Records)</figcaption></figure>
 
 **Courtney Love** teve seu momento crucial com o álbum *Live Through This* (1994), no qual todas as faixas são extremamente enérgicas e cheias de atitude. É aquele tipo de cd que você escuta e já sabe que nunca mais a banda fará nada igual, até pelas circunstâncias, época e objetivo sob o qual foi feito. Os outros são todos ramificações deste e do *Celebrity Skin *(1998). Principalmente os dois últimos, *America’s Sweetheart* (2004) e *Nobody’s Daughter* (2009 – capa ao lado).
 

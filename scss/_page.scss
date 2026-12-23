@@ -67,6 +67,12 @@ main {
                         @extend .col-12;
                         @extend .col-md-4;
 
+                        &.sem-capa {
+                            flex: 0 0 100%;
+                            max-width: 100%;
+                            padding-left: 0 !important;
+                        }
+
                         @extend .pl-0;
                         @extend .pl-md-4;
 

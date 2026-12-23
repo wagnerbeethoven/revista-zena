@@ -29,9 +29,9 @@ Confiram a [entrevista esclarecedora que Drauzio Valerra fez com Dr. Elisaldo Ca
 **Confira abaixo o cartaz do evento e o lambe lambe para a festa**
 
 <figure>
-    <img src="/img/pic/filipeta-lambe-lambe-marcha-maconha-recife-2010.jpg" alt="Cartaz do evento e o lambe lambe para a festa da Marcha da Maconha - Recife 2010">
+    <img src="{{ '/img/pic/filipeta-lambe-lambe-marcha-maconha-recife-2010.jpg' | relative_url }}" alt="Cartaz do evento e o lambe lambe para a festa da Marcha da Maconha - Recife 2010">
     <figcaption class="legenda">Cartaz do evento e o lambe lambe para a festa da Marcha da Maconha - Recife 2010</figcaption>
 </figure>
 
 [1]: http://www.oaksterdamuniversity.com/
-[2]: {{ site.baseurl }}/assets/docs/pdf/entrevista-drauzio-valerra-ao-dr-elisaldo-carlini.pdf
+[2]: https://drauziovarella.uol.com.br/entrevistas-2/maconha-entrevista/

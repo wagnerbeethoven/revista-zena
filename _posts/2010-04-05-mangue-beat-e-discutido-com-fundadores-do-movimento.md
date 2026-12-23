@@ -30,4 +30,4 @@ Roger de Renor, que, à época do nascimento do Mangue Beat era produtor musical
 
 **Confira abaixo algumas fotos do evento (Fotos: Divulgação)**
 
-<figure><img src="/img/pic/cafe-cultural-2010-fafire.jpg" alt="1º Café Cultural de 2010 da Fafire" title="1º Café Cultural de 2010 da Fafire" /><figcaption class="legenda">Fotos do 1º café cultural da Fafire com a mediação do Professor Alexandre Furtado. Marcelo Pereira, Fred 04, Silverio Pessoa e Roger  discutindo a estética do Mangue Beat. (Foto: Divulgação)</figcaption></figure>
+<figure><img src="{{ '/img/pic/cafe-cultural-2010-fafire.jpg' | relative_url }}" alt="1º Café Cultural de 2010 da Fafire" title="1º Café Cultural de 2010 da Fafire" /><figcaption class="legenda">Fotos do 1º café cultural da Fafire com a mediação do Professor Alexandre Furtado. Marcelo Pereira, Fred 04, Silverio Pessoa e Roger  discutindo a estética do Mangue Beat. (Foto: Divulgação)</figcaption></figure>

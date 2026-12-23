@@ -20,7 +20,7 @@ Ficção, história e ocultismo se mesclam numa trama contagiante. Albi foi, his
 
 Carlos Costa, em Quando dormem as feiticeiras, diz em cada página o que muito ficcionista não consegue dizer em um livro inteiro, como na passagem: "Existia dois tipos de visão: uma que toca a alma do mundo, a mais sagrada e difícil de exercer; e a outra, que é comum aos acontecimentos ordinários, mas que pode ser totalmente desfigurada de sentido se não houver treinamento e iniciação adequada". 
 
-<figure class="figure figure-30 right"><img src="/img/pic/quando-dormem-as-feiticeiras.jpg" alt="Quando Dormem as Feiticeiras" title="Quando Dormem as Feiticeiras" /><figcaption class="legenda">Quando Dormem as Feiticeiras</figcaption></figure>
+<figure class="figure figure-30 right"><img src="{{ '/img/pic/quando-dormem-as-feiticeiras.jpg' | relative_url }}" alt="Quando Dormem as Feiticeiras" title="Quando Dormem as Feiticeiras" /><figcaption class="legenda">Quando Dormem as Feiticeiras</figcaption></figure>
 Se a história parece medieval, afirmo que existem muitas Urtras na contemporaneidade. Bruxas com PhD e tudo mais. Historiadoras, antropólogas, biólogas, professoras… Adoradoras da natureza, interessadas nos mistérios metafísicos e femininos, visionárias que podem "atar e desatar as coisas, ver entre as brumas da ilusão e ascender ao portar da luz, das trevas, das sombras e dos sonhos", como as feiticeiras de Carlos.
 
 **Quando Dormem as Feiticeiras**  
@@ -30,6 +30,6 @@ Editora Novo Século
 
 ---
 
-<figure class="figure figure-50 left"><img src="/img/pic/carlos-costa-divulgacao.jpg" alt="Carlos Costa" title="Carlos Costa" /><figcaption class="legenda">Carlos Costa</figcaption></figure>
+<figure class="figure figure-50 left"><img src="{{ '/img/pic/carlos-costa-divulgacao.jpg' | relative_url }}" alt="Carlos Costa" title="Carlos Costa" /><figcaption class="legenda">Carlos Costa</figcaption></figure>
 **Saiba mais sobre o autor da obra, Carlos Costa**
 Formou-se em Odontologia e depois em Psicologia, e como ele mesmo costuma dizer, indo do dente ao transcendente. Desde tenra idade, possuía certa inquietação existencial, aliada ao interesse por astronomia, pelos grandes mistérios e pela vida além das estrelas. Desenvolveu cedo o gosto pelos livros, seus únicos companheiros nesta fase que, talvez, pudessem lhe dar respostas. Em Salvador, onde reside, iniciou sua busca espiritual, descobrindo as religiões orientais e o ocultismo. Mais tarde, aprofundou a vocação espiritual ao se iniciar no caminho da Magia e nas velhas religiões, tendo aí diversas experiências com o sagrado. Divide seu tempo entre a clínica em psicologia, o ensino e os escritos. Lançou nacionalmente em 2009 o livro, "Quando Dormem As Feiticeiras". Atualmente, está escrevendo o seu quarto romance.

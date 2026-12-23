@@ -1,0 +1,8 @@
+{% assign cover_path = nil %}
+{% if include.image and include.image != empty %}
+  {% assign candidate = '/img/pic/' | append: include.image %}
+  {% assign prefix = include.image | slice: 0, 5 %}
+  {% if prefix == '/img/' %}{% assign candidate = include.image %}{% endif %}
+  {% assign cover_file = site.static_files | where: 'path', candidate | first %}
+  {% if cover_file %}{% assign cover_path = candidate %}{% endif %}
+{% endif %}

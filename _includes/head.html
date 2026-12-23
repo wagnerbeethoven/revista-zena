@@ -6,7 +6,8 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   {% if page.marcador == 'pagina-inicial' %}
     {% assign lead = site.posts | first %}
-    {% if lead.image %}<link rel="preload" as="image" href="{{ '/img/pic/' | append: lead.image | relative_url | escape }}">{% endif %}
+    {% include resolve-cover.html image=lead.image %}
+    {% if cover_path %}<link rel="preload" as="image" href="{{ cover_path | relative_url | escape }}">{% endif %}
   {% endif %}
   <title>{% if page.title %}{{ page.title | strip_html | escape_once }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncatewords: 30 | escape_once }}{% else %}{{ site.tagline }}{% endif %}">
@@ -18,7 +19,8 @@
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{% if page.fulltitle %}{{ page.fulltitle | strip_html | escape_once }}{% else %}{{ page.title | strip_html | escape_once }} | {{ site.title }}{% endif %}">
   <meta property="og:description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncatewords: 30 | escape_once }}{% else %}{{ site.tagline }}{% endif %}">
-  <meta property="og:image" content="{% if page.image %}{{ '/img/pic/' | append: page.image | absolute_url }}{% else %}{{ '/img/opengraph.jpg' | absolute_url }}{% endif %}">
+  {% include resolve-cover.html image=page.image %}
+  <meta property="og:image" content="{{ cover_path | default: '/img/opengraph.jpg' | absolute_url | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:site_name" content="{{ site.title }}">
 

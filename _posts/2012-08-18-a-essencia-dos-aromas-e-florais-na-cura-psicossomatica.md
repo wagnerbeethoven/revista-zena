@@ -26,7 +26,7 @@ Os aromas estão presentes em todos os lugares, na nossa memória e nas relaçõ
 
 Os óleos aromáticos podem ser usados em banhos, massagens, inalações, assepsia bucal, gargarejos, compressas e posologia por via oral. Para cada sintoma é usado um aroma, por isso é necessário um conhecimento apurado para a automedicação ou a indicação de um terapeuta holístico experiente. Particularmente, gosto muito do Espaço Quintessência, "um verdadeiro oásis no bairro das Graças", ouvi de uma aluna de yoga assídua. Lá redespertei os sentidos adormecidos do meu olfato. Primeiro ao me deparar com um armário de incensos de várias fragrâncias, vários lugares e finalidades.
 
-<figure class="figure figure-50 right"><img src="/img/pic/aromas.jpg" alt="Vidros de florais produzidos no Espaço Quintessencia" title="Vidros de florais produzidos no Espaço Quintessencia" /><figcaption class="legenda">Vidros de florais produzidos no Espaço Quintessencia</figcaption></figure>
+<figure class="figure figure-50 right"><img src="{{ '/img/pic/aromas.jpg' | relative_url }}" alt="Vidros de florais produzidos no Espaço Quintessencia" title="Vidros de florais produzidos no Espaço Quintessencia" /><figcaption class="legenda">Vidros de florais produzidos no Espaço Quintessencia</figcaption></figure>
 
 Voltando aos Florais de Bach, e também à filosofia do Rig Veda, ele lembrou a importância de tratar a pessoa (a alma), além da doença. O médico acreditava que podia restaurar, por exemplo, a esperança perdida nas pessoas que acreditam que não conseguem mudar. "As ervas curam nossos medos, nossas ansiedades, nossas preocupações, nossas falhas e nossos erros, são estes que nós devemos detectar e não a doença, não importando qual seja, ela acabará" (Edward Bach, no livro "Os Doze Curadores").
 
@@ -38,7 +38,7 @@ De acordo com Carmen Monari, do Instituto Dr. Edward Bach do Brasil, fundado em 
 O Espaço Quintessência oferece yoga, Florais de Bach e Saint Germain, aromaterapia, resurfincing/avatar, meditação, reike, massagens. Além de possuir uma loja linda com livros, cds, roupas, acessórios, incensos e produtos naturais. Estou viciada – como é bom ter vícios saudáveis, no Kefir da Biologicus encontrado no espaço. Se vendesse em todas as esquinas seria o meu refrigerante. A empresa tem um trabalho confiável, é incubada no Instituto de Tecnologia de Pernambuco (Itep), e totalmente do bem. [Entre no site da Biologicus][1], conheça o projeto e os alimentos probióticos.
 
 
-<figure><img src="/img/pic/espacoquintessencia.jpg" alt="Espaço Quintessencia (Foto: Divulgação)" title="Espaço Quintessencia (Foto: Divulgação)" /><figcaption class="legenda">Espaço Quintessencia (Foto: Divulgação)</figcaption></figure>
+<figure><img src="{{ '/img/pic/espacoquintessencia.jpg' | relative_url }}" alt="Espaço Quintessencia (Foto: Divulgação)" title="Espaço Quintessencia (Foto: Divulgação)" /><figcaption class="legenda">Espaço Quintessencia (Foto: Divulgação)</figcaption></figure>
 
 Espaço Quintessência, Rua das Creoulas, 294, Graças.  
 Telefones: 81 3423-5653 / 81 98611-1960

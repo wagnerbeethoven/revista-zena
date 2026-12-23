@@ -1,5 +1,8 @@
+{% include resolve-cover.html image=page.image %}
+{% if cover_path %}
 <figure class="figure">
-    <img src="{{ '/img/pic/' | append: page.image | relative_url }}" fetchpriority="high"
+    <img src="{{ cover_path | relative_url }}" fetchpriority="high"
         alt="{{ page.title | strip_html | escape_once }} - {{ page.legend | strip_html | escape_once }}" title="{{ page.title | strip_html | escape_once }} - {{ page.legend | strip_html | escape_once }}" />
     <figcaption class="legend">{{page.legend}}</figcaption>
 </figure>
+{% endif %}
