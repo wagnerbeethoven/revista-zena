@@ -1,13 +1,10 @@
-/*
-sass --watch --style compressed scss:css
-*/
-
-@import 'base';
-@import 'placeholder';
-@import 'grid';
-@import 'header';
-@import 'nav';
-@import 'page';
-@import 'footer';
-@import 'aside';
-@import 'article';
+@use 'base';
+@use 'placeholder';
+@use 'grid';
+@use 'header';
+@use 'nav';
+@use 'page';
+@use 'footer';
+@use 'aside';
+@use 'article';
+@use 'accessibility';

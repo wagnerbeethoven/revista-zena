@@ -1,0 +1,37 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  {% if page.marcador == 'pagina-inicial' %}
+    {% assign lead = site.posts | first %}
+    {% if lead.image %}<link rel="preload" as="image" href="{{ '/img/pic/' | append: lead.image | relative_url | escape }}">{% endif %}
+  {% endif %}
+  <title>{% if page.title %}{{ page.title | strip_html | escape_once }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncatewords: 30 | escape_once }}{% else %}{{ site.tagline }}{% endif %}">
+
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/png" href="{{ '/img/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/img/favicon.png' | relative_url }}">
+
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{% if page.fulltitle %}{{ page.fulltitle | strip_html | escape_once }}{% else %}{{ page.title | strip_html | escape_once }} | {{ site.title }}{% endif %}">
+  <meta property="og:description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncatewords: 30 | escape_once }}{% else %}{{ site.tagline }}{% endif %}">
+  <meta property="og:image" content="{% if page.image %}{{ '/img/pic/' | append: page.image | absolute_url }}{% else %}{{ '/img/opengraph.jpg' | absolute_url }}{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% if page.fulltitle %}{{ page.fulltitle | strip_html | escape_once }}{% else %}{{ page.title | strip_html | escape_once }} | {{ site.title }}{% endif %}">
+  <meta name="twitter:description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncatewords: 30 | escape_once }}{% else %}{{ site.tagline }}{% endif %}">
+  <meta name="twitter:image" content="{{ '/img/social/banners/banner-twitter.png' | absolute_url }}">
+  <meta name="twitter:url" content="{{ page.url | absolute_url }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" crossorigin="anonymous"></script>
+</head>

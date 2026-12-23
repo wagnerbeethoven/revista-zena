@@ -1,14 +1,6 @@
 // Random header background
-window.onload = function () {
-  var imgr = Math.round(Math.random() * 9);
-  document.getElementById('header-paint').classList.add('header-paint-' + imgr);
-};
-
-// Scroll to top
-function topFunction() {
-  document.body.scrollTop = 0;
-  document.documentElement.scrollTop = 0;
-}
+const paint = Math.round(Math.random() * 9);
+document.getElementById('header-paint').classList.add('header-paint-' + paint);
 
 // AdSense auto ads
 (adsbygoogle = window.adsbygoogle || []).push({

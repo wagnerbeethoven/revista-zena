@@ -1,3 +1,7 @@
+@use 'tokens' as *;
+@use 'placeholder';
+@use 'grid';
+
 main {
 
     @extend .py-5;
@@ -78,6 +82,8 @@ main {
     }
 
     &-info {
+        .author strong { color: $cor-texto; }
+
         @extend .row;
         @extend .d-flex;
         @extend .align-items-center;
@@ -189,4 +195,9 @@ main {
     column-gap: 1em;
 
    
+}
+
+.section-title {
+    font-size: 1.17em;
+    margin-block: 1em;
 }

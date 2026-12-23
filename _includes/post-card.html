@@ -1,0 +1,31 @@
+<li
+    title="{{ post.title | strip_html | escape_once }} por {{post.author | join: ", " | escape_once }} em {{ post.date | date: '%d/%m/%Y' }}">
+    <div aria-hidden="true"
+        style="background-image: url('{{ '/img/pic/' | append: post.image | relative_url }}');"
+        class="chamada-foto">
+
+    </div>
+    <div class="chamada-texto">
+        <h2>
+            <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h2>
+        <p>
+            {{ post.excerpt | strip_html | truncatewords:30 }}
+        </p>
+        <div class="post-info">
+            <figure>
+                <img src="{{ '/img/authors/' | append: post.author-image | append: '.jpg' | relative_url }}"
+                    loading="lazy" decoding="async" class="avatar" alt="">
+            </figure>
+            <div>
+                <span class="author">
+                    {% include authors.html names=post.author highlight=true %}
+                </span>
+                <span class="category">
+                    {{post.categories}}
+                </span>
+            </div>
+        </div>
+
+    </div>
+</li>

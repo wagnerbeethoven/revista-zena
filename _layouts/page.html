@@ -1,12 +1,8 @@
 ---
-layout: home
+layout: default
 ---
 
-<figure class="figure">
-    <img src="{{ '/img/pic/' | append: page.image | relative_url }}" loading="lazy"
-        alt="{{page.title}} - {{page.legend}}" title="{{page.title}} - {{page.legend}}" />
-    <figcaption class="legend">{{page.legend}}</figcaption>
-</figure>
+{% include cover.html %}
 <article class="post">
     <h1 class="titulo">
         {{page.title}}

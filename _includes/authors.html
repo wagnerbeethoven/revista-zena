@@ -1,0 +1,4 @@
+{% assign author_count = include.names | size %}
+{% for author in include.names %}
+  {% unless forloop.first %}{% if forloop.last %}e {% else %}, {% endif %}{% endunless %}{% if include.highlight and author_count > 1 %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}
+{% endfor %}

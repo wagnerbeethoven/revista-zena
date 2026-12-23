@@ -1,0 +1,31 @@
+<header class="header">
+  <a href="{{ '/' | relative_url }}" class="header-icon" id="header-icon" aria-label="{{ site.title }} - Página inicial">
+    <div class="header-mask"></div>
+    <div id="header-paint" class="header-paint"></div>
+  </a>
+  <div class="header-navigation">
+    {% assign logo_tag = 'p' %}
+    {% if page.marcador == 'pagina-inicial' %}{% assign logo_tag = 'h1' %}{% endif %}
+    <{{ logo_tag }} class="site-title" title="{{ site.title }}">
+      <a class="site-logo" href="{{ '/' | relative_url }}" title="{{ site.title }}">
+        <img src="{{ '/img/logo.svg' | relative_url }}" alt="{{ site.title }}">
+      </a>
+    </{{ logo_tag }}>
+    <nav class="menu-collapse" aria-label="Navegação principal">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Página inicial</a>
+      <a href="{{ '/todas-as-publicacoes/' | relative_url }}"{% if page.url == '/todas-as-publicacoes/' %} aria-current="page"{% endif %}>Todas as publicações</a>
+      <a href="{{ '/sobre/' | relative_url }}"{% if page.url == '/sobre/' %} aria-current="page"{% endif %}>Sobre</a>
+      <a href="{{ '/contato/' | relative_url }}"{% if page.url == '/contato/' %} aria-current="page"{% endif %}>Contato</a>
+      <a class="rede-social" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/revistazena" title="Curta nossa página no Facebook">
+        <img src="{{ '/img/social/icones/facebook.svg' | relative_url }}" alt="Facebook da Revista Žena">
+      </a>
+      <a class="rede-social" target="_blank" rel="noopener noreferrer" href="https://twitter.com/revistazena" title="Siga nosso perfil no Twitter">
+        <img src="{{ '/img/social/icones/twitter.svg' | relative_url }}" alt="Twitter da Revista Žena">
+      </a>
+      <a class="rede-social" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/revistazena" title="Siga nosso perfil no Instagram">
+        <img src="{{ '/img/social/icones/instagram.svg' | relative_url }}" alt="Instagram da Revista Žena">
+      </a>
+    </nav>
+    <span class="clearfix"></span>
+  </div>
+</header>

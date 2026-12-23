@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: default
 title: "Página inicial"
 marcador: pagina-inicial
 ---
@@ -7,52 +7,7 @@ marcador: pagina-inicial
 <section class="post-list">
     <ul>
         {% for post in site.posts limit: 4 %}
-        <li onclick="location.href='{{ post.url | relative_url }}'"
-            title="{{ post.title }} por {{post.author}} em {{ post.date | date: '%d/%m/%Y' }}">
-            <div title=" {{ post.title }}"
-                style="background-image: url('{{ '/img/pic/' | append: post.image | relative_url }}');"
-                class="chamada-foto">
-
-            </div>
-            <div class="chamada-texto">
-                <h2>
-                    {{ post.title }}
-                </h2>
-                <p>
-                    {{ post.excerpt | strip_html | truncatewords:30 }}
-                </p>
-                <div class="post-info">
-                    <figure>
-                        <img src="{{ '/img/authors/' | append: post.author-image | append: '.jpg' | relative_url }}"
-                            class="avatar" alt="">
-                    </figure>
-                    <div>
-                        <span class="author">
-                            {% assign authorCount = post.author | size %}
-                            {% if authorCount == 0 %}
-
-                            {% elsif authorCount == 1 %}
-                            {{ post.author | first }}
-                            {% else %}
-                            {% for author in post.author %}
-                            {% if forloop.first %}
-                            <a href="{{ author.url }}"><strong>{{ author }}</strong></a>
-                            {% elsif forloop.last %}
-                            e <a href="{{ author.url }}"><strong>{{ author }}</strong></a>
-                            {% else %}
-                            , <a href="{{ author.url }}"><strong>{{ author }}</strong></a>
-                            {% endif %}
-                            {% endfor %}
-                            {% endif %}
-                        </span>
-                        <span class="category">
-                            {{post.categories}}
-                        </span>
-                    </div>
-                </div>
-
-            </div>
-        </li>
+        {% include post-card.html %}
         {% endfor %}
     </ul>
 </section>

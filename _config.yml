@@ -23,6 +23,8 @@ email: "revistazena@gmail.com"
 # Build
 sass:
   style: compressed
+  sass_dir: scss
+  sourcemap: always
 
 exclude:
   - README.md

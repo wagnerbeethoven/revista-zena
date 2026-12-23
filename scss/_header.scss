@@ -1,3 +1,6 @@
+@use 'placeholder';
+@use 'grid';
+
 .header {
     padding-top: 60px;
     @extend .clearfix;

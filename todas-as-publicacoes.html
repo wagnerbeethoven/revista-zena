@@ -7,14 +7,14 @@ legend: Escola japonesa abandonada (Foto &#58; Tokyo Times)
 ---
 
 <h2>Navegue pelas categorias</h2>
-<nav>
+<nav aria-label="Categorias">
     <ul> {% for category in site.categories %}
         <li>
             <a href="#{{ category | first | remove:' ' }}">
                 {{ category | first }}
             </a>
         </li>
-        {% if forloop.last %}{% else %}{% endif %}{% endfor %}
+        {% endfor %}
     </ul>
 </nav>
 
@@ -23,28 +23,13 @@ legend: Escola japonesa abandonada (Foto &#58; Tokyo Times)
     <h2>
         {{ category | first }}
     </h2>
-    <ul>{% for posts in category %}{% for post in posts %}{% if post.url %}
+    <ul>{% for post in category[1] %}
         <li>
             <a href="{{ post.url | relative_url }}">
-                <strong>{{ post.title }}</strong> &bull;{% assign authorCount = post.author | size %}
-                {% if authorCount == 0 %}
-
-                {% elsif authorCount == 1 %}
-                {{ post.author | first }}
-                {% else %}
-                {% for author in post.author %}
-                {% if forloop.first %}
-                {{ author }}
-                {% elsif forloop.last %}
-                e {{ author }}
-                {% else %}
-                , {{ author }}
-                {% endif %}
-                {% endfor %}
-                {% endif %}
+                <strong>{{ post.title }}</strong> &bull;{% include authors.html names=post.author %}
             </a>
         </li>
-        {% endif %}{% endfor %}{% endfor %}
+        {% endfor %}
     </ul>
 </section>
 {% endfor %}

@@ -1,6 +1,6 @@
-$cor-principal: #770e78;
-$cor-texto: #333;
-$base-line: 1.5rem;
+@use 'tokens' as *;
+@use 'placeholder';
+@use 'grid';
 
 body {
     font: normal normal 16px/1.5 "Open Sans", san-serif;
@@ -11,11 +11,6 @@ body {
 ul {
     @extend .pl-0;
     list-style: none;
-}
-
-.row {
-    @extend .ml-0;
-    @extend .mr-0;
 }
 
 

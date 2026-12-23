@@ -3,15 +3,16 @@ name: Publicar Revista Zena
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -20,6 +21,8 @@ jobs:
     steps:
       - name: Baixar o repositorio
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Configurar Ruby
         uses: ruby/setup-ruby@v1
@@ -27,20 +30,34 @@ jobs:
           bundler-cache: true
 
       - name: Configurar GitHub Pages
+        if: github.event_name != 'pull_request'
         id: pages
         uses: actions/configure-pages@v5
 
       - name: Gerar o site
-        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+            bundle exec jekyll build
+          else
+            bundle exec jekyll build --baseurl "$BASE_PATH"
+          fi
+          ruby .github/check_site.rb
         env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
           JEKYLL_ENV: production
 
       - name: Preparar artefato
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

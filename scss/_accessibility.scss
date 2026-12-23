@@ -1,0 +1,48 @@
+@use 'tokens' as *;
+
+.skip-link {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: 1rem;
+    background: white;
+    transform: translateY(-150%);
+
+    &:focus { transform: none; }
+}
+
+a:focus-visible {
+    outline: 3px solid $cor-principal;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px white;
+}
+
+.back-top {
+    display: block;
+    width: 70px;
+    margin: auto;
+    &:hover, &:focus, &:active { border: 0; }
+}
+
+.post-list li {
+    position: relative;
+    .chamada-texto { position: static; }
+    .post-link {
+        color: inherit;
+        border: 0;
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .coracao { animation: none; }
+}
+
+h1.site-title { font: inherit; }

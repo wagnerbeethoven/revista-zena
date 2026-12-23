@@ -1,0 +1,5 @@
+{% assign months = "janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro" | split: "," %}
+{% assign month = include.date | date: "%m" | minus: 1 %}
+<time datetime="{{ include.date | date_to_xmlschema }}">
+  {{ include.date | date: "%-d" }} de {{ months[month] }} de {{ include.date | date: "%Y" }}
+</time>
