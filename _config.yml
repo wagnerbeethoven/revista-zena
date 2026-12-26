@@ -4,7 +4,7 @@ name: Revista Žena
 tagline: "Artes e humanidades"
 description: "Revista cultural independente de artes e humanidades."
 url: "https://wagnerbeethoven.github.io"
-baseurl: "/revista-zena"
+baseurl: "/product-revista-zena"
 lang: pt-BR
 timezone: America/Recife
 
